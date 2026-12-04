@@ -3,7 +3,7 @@
 
 ## About
 
-`Data last updated on 11 Oct 2026`<br/>
+`Data last updated on 04 Dec 2026`<br/>
 
 This c++ tool reads data from `Data/FullData.json` and calculates all possible combinations of guns in [Weird Gun Game](https://www.roblox.com/games/94590879393563/). 
 Please note that I am not affiliated with the [Redscape Interactive Projects](https://www.roblox.com/communities/35232296/Redscape-Interactive-Projects#!/about)
@@ -20,7 +20,7 @@ originally provided by @zyadak. This was then verified later by reading roblox
 memory using @emma.5829's script. The data was merged with @spiderkitty410's
 google sheet which you can find
 [here](https://docs.google.com/spreadsheets/d/1Kc9aME3xlUC_vV5dFRe457OchqUOrwuiX_pQykjCF68/edit?gid=911413911#gid=911413911)
-This sheet was previously maintained by @mncastorm has unfortunately gone inactive.
+This sheet that was previously maintained by @mncastorm has unfortunately gone inactive.
 A new independent maintainer for a separate (private) sheet is opacef (@idontreallycare).
 
 ## Usage

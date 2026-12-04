@@ -28,20 +28,6 @@ recoilAimVertical: 4.554 - 5.6925
 movementSpeed: -133
 TTK: 0.223595 Seconds
 
-[ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: Snake Sniper, Stock: SG-43, Core: M1919 .30 Cal ]
-damage: 25 - 17.9804
-dropoffStuds: 176.904 - 373.464
-fireRate: 817.286
-adsSpread: 0.195536
-hipfireSpread: 3.51965
-reloadTime: 19.04
-magazineSize: 650
-health: 120
-recoilHipVertical: 8.052 - 10.065
-recoilAimVertical: 4.026 - 5.0325
-movementSpeed: -130.5
-TTK: 0.220241 Seconds
-
 [ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: FC200SH, Stock: SG-43, Core: M1919 .30 Cal ]
 damage: 25 - 17.9422
 dropoffStuds: 176.085 - 371.735
@@ -70,6 +56,20 @@ recoilAimVertical: 3.3 - 4.125
 movementSpeed: -129
 TTK: 0.227053 Seconds
 
+[ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: Snake Sniper, Stock: SG-43, Core: M1919 .30 Cal ]
+damage: 25 - 17.9804
+dropoffStuds: 176.904 - 373.464
+fireRate: 817.286
+adsSpread: 0.195536
+hipfireSpread: 3.51965
+reloadTime: 19.04
+magazineSize: 650
+health: 120
+recoilHipVertical: 8.052 - 10.065
+recoilAimVertical: 4.026 - 5.0325
+movementSpeed: -130.5
+TTK: 0.220241 Seconds
+
 [ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: X-Blaster, Stock: SG-43, Core: M60 ]
 damage: 20.2 - 11.1447
 dropoffStuds: 178.779 - 348.148
@@ -84,33 +84,19 @@ recoilAimVertical: 4.95 - 6.03
 movementSpeed: -121.025
 TTK: 0.236417 Seconds
 
-[ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: OwenGun, Stock: SG-43, Core: MG15 ]
-damage: 13 - 8.15877
-dropoffStuds: 175.148 - 202.803
+[ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: MP18, Stock: SG-43, Core: MG15 ]
+damage: 13 - 8.366
+dropoffStuds: 182.453 - 211.261
 fireRate: 1720.6
-adsSpread: 0.339405
-hipfireSpread: 1.81016
-reloadTime: 20.3728
-magazineSize: 650
-health: 116
-recoilHipVertical: 0.15 - 0.3
-recoilAimVertical: 0.045 - 0.09
-movementSpeed: -118.4
-TTK: 0.244101 Seconds
-
-[ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: Lightning Shot, Stock: SG-43, Core: MG15 ]
-damage: 13 - 8.4874
-dropoffStuds: 186.732 - 216.216
-fireRate: 1694.79
-adsSpread: 0.26136
-hipfireSpread: 1.39392
+adsSpread: 0.334686
+hipfireSpread: 1.78499
 reloadTime: 19.04
 magazineSize: 650
 health: 116
-recoilHipVertical: 0.207 - 0.414
-recoilAimVertical: 0.0621 - 0.1242
-movementSpeed: -125
-TTK: 0.247818 Seconds
+recoilHipVertical: 0.1845 - 0.369
+recoilAimVertical: 0.05535 - 0.1107
+movementSpeed: -123
+TTK: 0.244101 Seconds
 
 [ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: M1911, Stock: SG-43, Core: MG15 ]
 damage: 13 - 8.15631
@@ -124,6 +110,20 @@ health: 116
 recoilHipVertical: 0.13575 - 0.2715
 recoilAimVertical: 0.040725 - 0.08145
 movementSpeed: -121
+TTK: 0.244101 Seconds
+
+[ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: Snake Sniper, Stock: SG-43, Core: MG15 ]
+damage: 13 - 8.4874
+dropoffStuds: 186.732 - 216.216
+fireRate: 1720.6
+adsSpread: 0.293304
+hipfireSpread: 1.56429
+reloadTime: 19.04
+magazineSize: 650
+health: 116
+recoilHipVertical: 0.183 - 0.366
+recoilAimVertical: 0.0549 - 0.1098
+movementSpeed: -122.5
 TTK: 0.244101 Seconds
 
 [ Barrel: M134 Minigun, Magazine: M134 Minigun, Grip: Beretta, Stock: SG-43, Core: MG15 ]

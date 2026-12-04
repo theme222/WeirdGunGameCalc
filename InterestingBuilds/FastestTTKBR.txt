@@ -1,7 +1,7 @@
 ./wggcalc -o InterestingBuilds/FastestTTKBR.txt -i BR --speedMin -10 --spreadAimMax 0.6 --recoilAimMax 7.5 --magazineMin 20 --rangeMin 150 --pelletMax 1 --ffm Semi 
 Current top 10 guns are: 
 [ Barrel: M40, Magazine: FAL, Grip: FG-42, Stock: M1919 .30 Cal, Core: SKS ]
-damage: 33.44 - 22.9064
+damage: 33.792 - 23.1475
 dropoffStuds: 157.625 - 485
 fireRate: 589.589
 adsSpread: 0.19754
@@ -14,78 +14,8 @@ recoilAimVertical: 6.71408 - 7.38549
 movementSpeed: -9.5
 TTK: 0.203532 Seconds
 
-[ Barrel: M40, Magazine: FAL, Grip: M-16-CQB, Stock: Negev, Core: SKS ]
-damage: 33.44 - 23.2435
-dropoffStuds: 162.669 - 500.52
-fireRate: 586.188
-adsSpread: 0.166
-hipfireSpread: 3.32
-reloadTime: 2.3976
-magazineSize: 20
-health: 5
-recoilHipVertical: 13.5279 - 14.8806
-recoilAimVertical: 6.76393 - 7.44032
-movementSpeed: -7.5
-TTK: 0.204713 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: VSSR, Stock: Negev, Core: SKS ]
-damage: 33.44 - 23.0855
-dropoffStuds: 160.305 - 493.245
-fireRate: 586.188
-adsSpread: 0.18592
-hipfireSpread: 3.7184
-reloadTime: 2.16
-magazineSize: 20
-health: 5
-recoilHipVertical: 12.8549 - 14.1404
-recoilAimVertical: 6.42746 - 7.0702
-movementSpeed: -9.5
-TTK: 0.204713 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: Mega Soaker, Stock: Negev, Core: SKS ]
-damage: 33.44 - 22.9064
-dropoffStuds: 157.625 - 485
-fireRate: 586.188
-adsSpread: 0.18592
-hipfireSpread: 3.7184
-reloadTime: 2.16
-magazineSize: 20
-health: 5
-recoilHipVertical: 13.1137 - 14.4251
-recoilAimVertical: 6.55687 - 7.21255
-movementSpeed: -5.5
-TTK: 0.204713 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: Slugger, Stock: Negev, Core: SKS ]
-damage: 33.44 - 22.9064
-dropoffStuds: 157.625 - 485
-fireRate: 586.188
-adsSpread: 0.19256
-hipfireSpread: 3.8512
-reloadTime: 2.16
-magazineSize: 20
-health: 5
-recoilHipVertical: 13.6314 - 14.9945
-recoilAimVertical: 6.81569 - 7.49726
-movementSpeed: -7.5
-TTK: 0.204713 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: AR-10, Stock: Negev, Core: SKS ]
-damage: 33.44 - 22.5904
-dropoffStuds: 152.896 - 470.45
-fireRate: 580.326
-adsSpread: 0.166
-hipfireSpread: 3.32
-reloadTime: 2.16
-magazineSize: 23
-health: 5
-recoilHipVertical: 13.4588 - 14.8047
-recoilAimVertical: 6.72942 - 7.40236
-movementSpeed: -7.5
-TTK: 0.20678 Seconds
-
 [ Barrel: M40, Magazine: FAL, Grip: AUTO-12, Stock: M1919 .30 Cal, Core: SKS ]
-damage: 33.44 - 22.5904
+damage: 33.792 - 22.8282
 dropoffStuds: 152.896 - 470.45
 fireRate: 573.715
 adsSpread: 0.19754
@@ -99,7 +29,7 @@ movementSpeed: -9.5
 TTK: 0.209163 Seconds
 
 [ Barrel: M40, Magazine: FAL, Grip: VSSR, Stock: AUTO-12, Core: SKS ]
-damage: 33.44 - 23.0855
+damage: 33.792 - 23.3285
 dropoffStuds: 160.305 - 493.245
 fireRate: 572.015
 adsSpread: 0.18592
@@ -111,20 +41,6 @@ recoilHipVertical: 13.4861 - 14.8347
 recoilAimVertical: 6.74304 - 7.41734
 movementSpeed: -9
 TTK: 0.209785 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: DP-27, Stock: Negev, Core: SKS ]
-damage: 33.44 - 22.9064
-dropoffStuds: 157.625 - 485
-fireRate: 571.533
-adsSpread: 0.166
-hipfireSpread: 3.32
-reloadTime: 1.92132
-magazineSize: 20
-health: 10.95
-recoilHipVertical: 13.2949 - 14.6244
-recoilAimVertical: 6.64746 - 7.3122
-movementSpeed: -7.5
-TTK: 0.209962 Seconds
 
 [ Barrel: FAL, Magazine: Burton, Grip: M1891, Stock: Dragunov, Core: SKS ]
 damage: 33.4112 - 21.9792
@@ -139,4 +55,88 @@ recoilHipVertical: 13.6 - 14.96
 recoilAimVertical: 6.8 - 7.48
 movementSpeed: -4.6
 TTK: 0.210247 Seconds
+
+[ Barrel: FC200SH, Magazine: Drill, Grip: Musket, Stock: Dragunov, Core: SKS ]
+damage: 33.6201 - 22.3947
+dropoffStuds: 153.234 - 471.488
+fireRate: 569.114
+adsSpread: 0.5236
+hipfireSpread: 10.472
+reloadTime: 12.4146
+magazineSize: 108
+health: -3
+recoilHipVertical: 13.6 - 14.96
+recoilAimVertical: 6.8 - 7.48
+movementSpeed: 3
+TTK: 0.210854 Seconds
+
+[ Barrel: M40, Magazine: FAL, Grip: M-16-CQB, Stock: Chauchat, Core: SKS ]
+damage: 33.792 - 23.4881
+dropoffStuds: 162.669 - 500.52
+fireRate: 566.913
+adsSpread: 0.1826
+hipfireSpread: 3.652
+reloadTime: 2.0313
+magazineSize: 20
+health: 5
+recoilHipVertical: 13.242 - 14.5662
+recoilAimVertical: 6.621 - 7.2831
+movementSpeed: -5.5
+TTK: 0.211673 Seconds
+
+[ Barrel: M40, Magazine: FAL, Grip: Slugger, Stock: Chauchat, Core: SKS ]
+damage: 33.792 - 23.1475
+dropoffStuds: 157.625 - 485
+fireRate: 566.913
+adsSpread: 0.211816
+hipfireSpread: 4.23632
+reloadTime: 1.83
+magazineSize: 20
+health: 5
+recoilHipVertical: 13.3433 - 14.6777
+recoilAimVertical: 6.67167 - 7.33884
+movementSpeed: -5.5
+TTK: 0.211673 Seconds
+
+[ Barrel: M40, Magazine: FAL, Grip: Hecate II, Stock: Chauchat, Core: SKS ]
+damage: 33.792 - 23.1475
+dropoffStuds: 157.625 - 485
+fireRate: 566.913
+adsSpread: 0.167079
+hipfireSpread: 3.34158
+reloadTime: 1.9764
+magazineSize: 20
+health: 5
+recoilHipVertical: 13.3011 - 14.6312
+recoilAimVertical: 6.65056 - 7.31561
+movementSpeed: -9.5
+TTK: 0.211673 Seconds
+
+[ Barrel: M40, Magazine: FAL, Grip: VSSR, Stock: Chauchat, Core: SKS ]
+damage: 33.792 - 23.3285
+dropoffStuds: 160.305 - 493.245
+fireRate: 566.913
+adsSpread: 0.204512
+hipfireSpread: 4.09024
+reloadTime: 1.83
+magazineSize: 20
+health: 5
+recoilHipVertical: 12.5833 - 13.8416
+recoilAimVertical: 6.29164 - 6.9208
+movementSpeed: -7.5
+TTK: 0.211673 Seconds
+
+[ Barrel: M40, Magazine: FAL, Grip: Mega Soaker, Stock: Chauchat, Core: SKS ]
+damage: 33.792 - 23.1475
+dropoffStuds: 157.625 - 485
+fireRate: 566.913
+adsSpread: 0.204512
+hipfireSpread: 4.09024
+reloadTime: 1.83
+magazineSize: 20
+health: 5
+recoilHipVertical: 12.8366 - 14.1203
+recoilAimVertical: 6.41831 - 7.06015
+movementSpeed: -3.5
+TTK: 0.211673 Seconds
 

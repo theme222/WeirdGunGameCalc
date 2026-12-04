@@ -14,20 +14,6 @@ recoilAimVertical: 1.2 - 2.8
 movementSpeed: 11
 TTK: 0.287799 Seconds
 
-[ Barrel: Lex, Magazine: P08 Artillery, Grip: MP18, Stock: None, Core: Type 14 ]
-damage: 33.66 - 19.6221
-dropoffStuds: 40.7459 - 93.1334
-fireRate: 407.835
-adsSpread: 0.2275
-hipfireSpread: 0.637
-reloadTime: 3.075
-magazineSize: 27
-health: -4
-recoilHipVertical: 8.2656 - 19.2864
-recoilAimVertical: 1.65312 - 3.85728
-movementSpeed: 7
-TTK: 0.294237 Seconds
-
 [ Barrel: Lex, Magazine: P08 Artillery, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
 damage: 33.66 - 19.416
 dropoffStuds: 40.2192 - 91.9296
@@ -42,32 +28,32 @@ recoilAimVertical: 1.63968 - 3.82592
 movementSpeed: 7.5
 TTK: 0.294237 Seconds
 
-[ Barrel: Deagle, Magazine: Scar H, Grip: Beretta, Stock: None, Core: Type 14 ]
-damage: 35.1543 - 20.1724
-dropoffStuds: 40.5627 - 92.7147
+[ Barrel: Lex, Magazine: P08 Artillery, Grip: MP18, Stock: None, Core: Type 14 ]
+damage: 33.66 - 19.6221
+dropoffStuds: 40.7459 - 93.1334
+fireRate: 407.835
+adsSpread: 0.2275
+hipfireSpread: 0.637
+reloadTime: 3.075
+magazineSize: 27
+health: -4
+recoilHipVertical: 8.2656 - 19.2864
+recoilAimVertical: 1.65312 - 3.85728
+movementSpeed: 7
+TTK: 0.294237 Seconds
+
+[ Barrel: Deagle, Magazine: Scar H, Grip: M-16-CQB, Stock: None, Core: Type 14 ]
+damage: 35.1543 - 19.9539
+dropoffStuds: 40.0167 - 91.4667
 fireRate: 405
 adsSpread: 0.25
 hipfireSpread: 0.7
-reloadTime: 4.68
+reloadTime: 4.995
 magazineSize: 20
 health: -4
-recoilHipVertical: 11.625 - 27.125
-recoilAimVertical: 2.325 - 5.425
-movementSpeed: 9.3
-TTK: 0.296296 Seconds
-
-[ Barrel: Deagle, Magazine: Scar H, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
-damage: 35.1543 - 20.3285
-dropoffStuds: 40.9527 - 93.6062
-fireRate: 405
-adsSpread: 0.22
-hipfireSpread: 0.616
-reloadTime: 4.5
-magazineSize: 20
-health: -4
-recoilHipVertical: 14.1825 - 33.0925
-recoilAimVertical: 2.8365 - 6.6185
-movementSpeed: 5.5
+recoilHipVertical: 9.58481 - 22.3646
+recoilAimVertical: 1.91696 - 4.47291
+movementSpeed: 7
 TTK: 0.296296 Seconds
 
 [ Barrel: Deagle, Magazine: Fedorov, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
@@ -84,18 +70,32 @@ recoilAimVertical: 2.79112 - 6.5126
 movementSpeed: 5.5
 TTK: 0.296296 Seconds
 
-[ Barrel: Deagle, Magazine: Fedorov, Grip: Beretta, Stock: None, Core: Type 14 ]
-damage: 34.1432 - 19.3885
-dropoffStuds: 40.0706 - 91.5899
+[ Barrel: Deagle, Magazine: Scar H, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
+damage: 35.1543 - 20.3285
+dropoffStuds: 40.9527 - 93.6062
 fireRate: 405
-adsSpread: 0.25
-hipfireSpread: 0.7
-reloadTime: 4.16
-magazineSize: 25
+adsSpread: 0.22
+hipfireSpread: 0.616
+reloadTime: 4.5
+magazineSize: 20
 health: -4
-recoilHipVertical: 11.439 - 26.691
-recoilAimVertical: 2.2878 - 5.3382
-movementSpeed: 9.3
+recoilHipVertical: 14.1825 - 33.0925
+recoilAimVertical: 2.8365 - 6.6185
+movementSpeed: 5.5
+TTK: 0.296296 Seconds
+
+[ Barrel: Deagle, Magazine: Scar H, Grip: X-Blaster, Stock: None, Core: Type 14 ]
+damage: 35.1543 - 19.9539
+dropoffStuds: 40.0167 - 91.4667
+fireRate: 405
+adsSpread: 0.295
+hipfireSpread: 0.826
+reloadTime: 4.5
+magazineSize: 20
+health: -2.05
+recoilHipVertical: 11.625 - 27.125
+recoilAimVertical: 2.325 - 5.425
+movementSpeed: 9.275
 TTK: 0.296296 Seconds
 
 [ Barrel: Deagle, Magazine: Fedorov, Grip: MP18, Stock: None, Core: Type 14 ]
@@ -112,6 +112,20 @@ recoilAimVertical: 2.81399 - 6.56599
 movementSpeed: 5
 TTK: 0.296296 Seconds
 
+[ Barrel: Deagle, Magazine: Fedorov, Grip: Beretta, Stock: None, Core: Type 14 ]
+damage: 34.1432 - 19.3885
+dropoffStuds: 40.0706 - 91.5899
+fireRate: 405
+adsSpread: 0.25
+hipfireSpread: 0.7
+reloadTime: 4.16
+magazineSize: 25
+health: -4
+recoilHipVertical: 11.439 - 26.691
+recoilAimVertical: 2.2878 - 5.3382
+movementSpeed: 9.3
+TTK: 0.296296 Seconds
+
 [ Barrel: Deagle, Magazine: Scar H, Grip: MP18, Stock: None, Core: Type 14 ]
 damage: 35.1543 - 20.5431
 dropoffStuds: 41.489 - 94.832
@@ -124,19 +138,5 @@ health: -4
 recoilHipVertical: 14.2987 - 33.3638
 recoilAimVertical: 2.85975 - 6.67275
 movementSpeed: 5
-TTK: 0.296296 Seconds
-
-[ Barrel: Deagle, Magazine: Scar H, Grip: X-Blaster, Stock: None, Core: Type 14 ]
-damage: 35.1543 - 19.9539
-dropoffStuds: 40.0167 - 91.4667
-fireRate: 405
-adsSpread: 0.295
-hipfireSpread: 0.826
-reloadTime: 4.5
-magazineSize: 20
-health: -2.05
-recoilHipVertical: 11.625 - 27.125
-recoilAimVertical: 2.325 - 5.425
-movementSpeed: 9.275
 TTK: 0.296296 Seconds
 

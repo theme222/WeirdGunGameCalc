@@ -41,18 +41,74 @@ recoilAimVertical: 247.284 - 304.984
 movementSpeed: 0.1
 TTK: 0.647249 Seconds
 
-[ Barrel: Arisaka, Magazine: Type 99, Grip: Arisaka, Stock: AWM, Core: Barret .50 ]
-damage: 71.82 - 42.3023
-dropoffStuds: 212.8 - 457.52
+[ Barrel: M1891, Magazine: Mas-38, Grip: Arisaka, Stock: Winchester, Core: Barret .50 ]
+damage: 68.495 - 45.0117
+dropoffStuds: 245.76 - 528.384
 fireRate: 90
-adsSpread: 0.139838
-hipfireSpread: 5.59354
-reloadTime: 2.244
-magazineSize: 30
+adsSpread: 0.149719
+hipfireSpread: 5.98877
+reloadTime: 3.22
+magazineSize: 32
+health: -6
+recoilHipVertical: 234.315 - 288.988
+recoilAimVertical: 222.599 - 274.539
+movementSpeed: 0.200001
+TTK: 0.666667 Seconds
+
+[ Barrel: Arisaka, Magazine: Mas-38, Grip: Arisaka, Stock: AWM, Core: Barret .50 ]
+damage: 68.495 - 39.1408
+dropoffStuds: 204.8 - 440.32
+fireRate: 90
+adsSpread: 0.147283
+hipfireSpread: 5.89134
+reloadTime: 2.0944
+magazineSize: 32
 health: -12
-recoilHipVertical: 300.523 - 370.645
-recoilAimVertical: 285.496 - 352.112
-movementSpeed: 2
+recoilHipVertical: 320.726 - 395.562
+recoilAimVertical: 304.689 - 375.784
+movementSpeed: 5.1
+TTK: 0.666667 Seconds
+
+[ Barrel: AWM, Magazine: Mas-38, Grip: Arisaka, Stock: Hunter, Core: Barret .50 ]
+damage: 71.9197 - 45.7211
+dropoffStuds: 235.52 - 506.368
+fireRate: 90
+adsSpread: 0.149719
+hipfireSpread: 5.98877
+reloadTime: 2.8
+magazineSize: 32
+health: -6
+recoilHipVertical: 410.051 - 505.73
+recoilAimVertical: 389.549 - 480.443
+movementSpeed: 0.200001
+TTK: 0.666667 Seconds
+
+[ Barrel: AWM, Magazine: Mas-38, Grip: Arisaka, Stock: Winchester, Core: Barret .50 ]
+damage: 71.9197 - 45.7211
+dropoffStuds: 235.52 - 506.368
+fireRate: 90
+adsSpread: 0.149719
+hipfireSpread: 5.98877
+reloadTime: 2.8
+magazineSize: 32
+health: -6
+recoilHipVertical: 410.051 - 505.73
+recoilAimVertical: 389.549 - 480.443
+movementSpeed: 0.200001
+TTK: 0.666667 Seconds
+
+[ Barrel: M1891, Magazine: Mas-38, Grip: Arisaka, Stock: Hunter, Core: Barret .50 ]
+damage: 68.495 - 45.0117
+dropoffStuds: 245.76 - 528.384
+fireRate: 90
+adsSpread: 0.149719
+hipfireSpread: 5.98877
+reloadTime: 3.22
+magazineSize: 32
+health: -6
+recoilHipVertical: 234.315 - 288.988
+recoilAimVertical: 222.599 - 274.539
+movementSpeed: 0.200001
 TTK: 0.666667 Seconds
 
 [ Barrel: The Chief, Magazine: Mas-38, Grip: Arisaka, Stock: AWM, Core: Barret .50 ]
@@ -81,61 +137,5 @@ health: -12
 recoilHipVertical: 315.675 - 389.333
 recoilAimVertical: 299.891 - 369.866
 movementSpeed: 3
-TTK: 0.666667 Seconds
-
-[ Barrel: Arisaka, Magazine: Mas-38, Grip: Arisaka, Stock: AWM, Core: Barret .50 ]
-damage: 68.495 - 39.1408
-dropoffStuds: 204.8 - 440.32
-fireRate: 90
-adsSpread: 0.147283
-hipfireSpread: 5.89134
-reloadTime: 2.0944
-magazineSize: 32
-health: -12
-recoilHipVertical: 320.726 - 395.562
-recoilAimVertical: 304.689 - 375.784
-movementSpeed: 5.1
-TTK: 0.666667 Seconds
-
-[ Barrel: AWM, Magazine: Mas-38, Grip: Arisaka, Stock: Winchester, Core: Barret .50 ]
-damage: 71.9197 - 45.7211
-dropoffStuds: 235.52 - 506.368
-fireRate: 90
-adsSpread: 0.149719
-hipfireSpread: 5.98877
-reloadTime: 2.8
-magazineSize: 32
-health: -6
-recoilHipVertical: 410.051 - 505.73
-recoilAimVertical: 389.549 - 480.443
-movementSpeed: 0.200001
-TTK: 0.666667 Seconds
-
-[ Barrel: Arisaka, Magazine: AK-12, Grip: Arisaka, Stock: AWM, Core: Barret .50 ]
-damage: 66.5 - 38.833
-dropoffStuds: 210.5 - 452.575
-fireRate: 90
-adsSpread: 0.147122
-hipfireSpread: 5.88487
-reloadTime: 1.6456
-magazineSize: 30
-health: -12
-recoilHipVertical: 287.896 - 355.071
-recoilAimVertical: 273.501 - 337.318
-movementSpeed: 3
-TTK: 0.666667 Seconds
-
-[ Barrel: M1891, Magazine: Mas-38, Grip: Arisaka, Stock: Winchester, Core: Barret .50 ]
-damage: 68.495 - 45.0117
-dropoffStuds: 245.76 - 528.384
-fireRate: 90
-adsSpread: 0.149719
-hipfireSpread: 5.98877
-reloadTime: 3.22
-magazineSize: 32
-health: -6
-recoilHipVertical: 234.315 - 288.988
-recoilAimVertical: 222.599 - 274.539
-movementSpeed: 0.200001
 TTK: 0.666667 Seconds
 

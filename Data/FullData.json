@@ -202,7 +202,7 @@
         "Name": "Medal",
         "Category": "AR",
         "Detection_Radius": -15.0,
-        "Fire_Rate": 13.5,
+        "Fire_Rate": 14.5,
         "Movement_Speed": 4.0,
         "Recoil": -13.0,
         "Damage": -1,
@@ -270,6 +270,24 @@
       "Recoil": -16,
       "Spin_Up": 0.35
     },
+    {
+      "Price_Type": "Robux",
+      "Name": "Frankenstein",
+      "Category": "AR",
+      "Range": -5,
+      "Fire_Rate": 18,
+      "Movement_Speed": -2,
+      "Spin_Up": 0.4
+    },
+    {
+      "Price_Type": "Coin",
+      "Name": "Charge Rifle",
+      "Category": "AR",
+      "Damage": 15,
+      "Range": 10,
+      "Recoil": 15,
+      "Spin_Up": 0.25
+    },
 	    {
       "Price_Type": "Coin",
       "Name": "M-16-CQB",
@@ -289,12 +307,11 @@
       "Price_Type": "Coin",
       "Name": "M203",
       "Category": "AR",
-      "Damage": 50,
+      "Blast_Radius": 150,
+      "Damage": 60,
+      "Fire_Rate": -80,
       "Recoil": 100,
-      "Reload_Speed": 200,
-      "Fire_Rate": -75,
-      "Magazine_Cap": -80,
-      "Blast_Radius": 250
+      "Reload_Speed": 10
     },
       {
         "Price_Type": "Coin",
@@ -304,7 +321,7 @@
         "Range": 25.0,
         "Recoil": -5.0,
         "Spread": -20.0,
-        "Damage": -5
+        "Damage": -4
       },
       {
         "Price_Type": "Coin",
@@ -451,6 +468,15 @@
       "Health": 6,
       "Magazine_Cap": -25
     },
+    {
+      "Price_Type": "Limited",
+      "Name": "Witch Shot",
+      "Category": "Sniper",
+      "Damage": -3,
+      "Recoil": 50,
+      "Fire_Rate": 12,
+      "Movement_Speed": 4
+    },
       {
         "Price_Type": "Coin",
         "Name": "MAC-10",
@@ -576,7 +602,7 @@
         "Movement_Speed": 2.3,
         "Range": -12.0,
         "Recoil": 15.0,
-        "Spread": 17.0
+        "Spread": 27.0
       },
       {
         "Price_Type": "Coin",
@@ -671,7 +697,7 @@
         "Category": "SMG",
         "Fire_Rate": 30.0,
         "Magazine_Cap": 30,
-        "Damage": -8,
+        "Damage": -8.5,
         "Range": -7.0,
         "Spread": 15
       },
@@ -700,7 +726,7 @@
       "Damage": 16,
       "Range": 2,
       "Recoil": -12,
-      "Fire_Rate": -1.5,
+      "Fire_Rate": -3.0,
       "Movement_Speed": 3,
       "Spread": 50
     },
@@ -1126,7 +1152,7 @@
         "Price_Type": "WC",
         "Name": "FG-42",
         "Category": "BR",
-        "Damage": 8.0,
+        "Damage": 5.0,
         "Fire_Rate": 4.0,
         "Range": 4.0,
         "Recoil": 32.0,
@@ -1197,6 +1223,15 @@
       "Movement_Speed": -8,
       "Health": 13
     },
+      {
+        "Price_Type": "Limited",
+        "Name": "Hunter",
+        "Category": "BR",
+        "Fire_Rate": 8.0,
+        "Movement_Speed": 2.0,
+        "Reload_Speed": 4.0,
+        "Spread": 14.0
+      },
       {
         "Price_Type": "WC",
         "Name": "USS Iowa",
@@ -1740,9 +1775,19 @@
       "Damage": 10,
       "Movement_Speed": 15,
       "Reload_Speed": -20,
-      "Fire_Rate": -50,
+      "Fire_Rate": -5,
       "Recoil": 46
-
+    },
+    {
+      "Price_Type": "Coin",
+      "Name": "Triple Royal",
+      "Category": "Sidearm",
+      "Damage": 8,
+      "Range": -10,
+      "Recoil": 25,
+      "Fire_Rate": -10,
+      "Spread": 10,
+      "Pellets": 50
     }
     ],
     "Magazines": [
@@ -2060,6 +2105,28 @@
 	  "Spread": -15,
       "Range": -3
     },
+    {
+      "Price_Type": "Robux",
+      "Name": "Frankenstein",
+      "Category": "AR",
+      "Magazine_Size": 128,
+      "Reload_Time": 7,
+      "Recoil": 19,
+      "Fire_Rate": 20,
+      "Health": 3,
+      "Spin_Up": 0.5
+    },
+    {
+      "Price_Type": "Coin",
+      "Name": "Charge Rifle",
+      "Category": "AR",
+      "Magazine_Size": 24,
+      "Reload_Time": 3,
+      "Damage": 10,
+      "Recoil": -8,
+      "Fire_Rate": -5,
+      "Spin_Up": 0.15
+    },
       {
         "Price_Type": "Coin",
         "Name": "M40",
@@ -2228,6 +2295,17 @@
       "Recoil": 180,
       "Movement_Speed": -13
     },
+    {
+      "Price_Type": "Limited",
+      "Name": "Witch Shot",
+      "Category": "Sniper",
+      "Magazine_Size": 8,
+      "Reload_Time": 4.5,
+      "Damage": -4,
+      "Recoil": 54,
+      "Fire_Rate": 30,
+      "Spread": -15
+    },
       {
         "Price_Type": "Coin",
         "Name": "MAC-10",
@@ -2248,7 +2326,8 @@
         "Fire_Rate": 17.0,
         "Movement_Speed": 3.0,
         "Recoil": -24.0,
-        "Range": -10.0
+        "Range": -10.0,
+        "Damage": -1.5
       },
       {
         "Price_Type": "Coin",
@@ -3088,6 +3167,18 @@
       "Blast_Radius": 100
     },
       {
+        "Price_Type": "Limited",
+        "Name": "Hunter",
+        "Category": "BR",
+        "Magazine_Size": 7.0,
+        "Reload_Time": 4,
+        "Damage": 13,
+        "Fire_Rate": 6.0,
+        "Movement_Speed": 2.0,
+        "Recoil": -28.0,
+        "Spread": 30.0
+      },
+      {
         "Price_Type": "WC",
         "Name": "USS Iowa",
         "Category": "Weird",
@@ -3590,7 +3681,19 @@
       "Damage": 20,
       "Movement_Speed": 15,
       "Recoil": 57,
-      "Health": -15
+      "Health": -6
+    },
+    {
+      "Price_Type": "Coin",
+      "Name": "Triple Royal",
+      "Category": "Sidearm",
+      "Magazine_Size": 3,
+      "Reload_Time": 2.6,
+      "Damage": 10,
+      "Range": -8,
+      "Recoil": 35,
+      "Fire_Rate": 8,
+      "Pellets": 40
     }
     ],
     "Grips": [
@@ -3823,6 +3926,21 @@
       "Range": 4,
 	  "Reload_Speed": 11.0
     },
+    {
+      "Price_Type": "Robux",
+      "Name": "Frankenstein",
+      "Category": "AR",
+      "Spread": -12,
+      "Equip_Time": -20
+    },
+    {
+      "Price_Type": "Coin",
+      "Name": "Charge Rifle",
+      "Category": "AR",
+      "Recoil": 8,
+      "Reload_Speed": -12,
+      "Spread": -10
+    },
       {
         "Price_Type": "Coin",
         "Name": "M40",
@@ -3943,6 +4061,15 @@
       "Movement_Speed": -11,
       "Health": 4
     },
+    {
+      "Price_Type": "Limited",
+      "Name": "Witch Shot",
+      "Category": "Sniper",
+      "Movement_Speed": 4,
+      "Health": -2,
+      "Magazine_Cap": 15
+    },
+
       {
         "Price_Type": "Coin",
         "Name": "MAC-10",
@@ -4557,6 +4684,15 @@
     },
       {
         "Price_Type": "Limited",
+        "Name": "Hunter",
+        "Category": "BR",
+        "Fire_Rate": 3.0,
+        "Movement_Speed": 5,
+        "Recoil": 19.0,
+        "Reload_Speed": 6.0
+      },
+      {
+        "Price_Type": "Limited",
         "Name": "Paintball",
         "Category": "Weird",
         "Movement_Speed": 4.0,
@@ -4908,7 +5044,15 @@
       "Reload_Speed": -10,
       "Fire_Rate": -5,
       "Movement_Speed": 15,
-      "Health": -15
+      "Health": -6
+    },
+    {
+      "Price_Type": "Coin",
+      "Name": "Triple Royal",
+      "Category": "Sidearm",
+      "Recoil": -15,
+      "Reload_Speed": -10,
+      "Movement_Speed": -2
     }
     ],
     "Stocks": [
@@ -5041,7 +5185,7 @@
         "Price_Type": "WC",
         "Name": "AR-8X",
         "Category": "AR",
-        "Fire_Rate": 5.7,
+        "Fire_Rate": 4.0,
         "Movement_Speed": -2.0,
         "Spread": 14.0
       },
@@ -5114,8 +5258,8 @@
       "Name": "Malyuk",
       "Category": "AR",
       "Reload_Speed": -8,
-      "Fire_Rate": 4,
-      "Magazine_Cap": -14
+      "Fire_Rate": 5.7,
+      "Magazine_Cap": -17
     },
     {
       "Price_Type": "Coin",
@@ -5133,6 +5277,24 @@
       "Reload_Speed": -12,
       "Movement_Speed": 7,
       "Spread": 13
+    },
+    {
+      "Price_Type": "Robux",
+      "Name": "Frankenstein",
+      "Category": "AR",
+      "Movement_Speed": -5,
+      "Equip_Time": 40,
+      "Magazine_Cap": 40,
+      "Spin_Up": 0.5
+    },
+    {
+      "Price_Type": "Coin",
+      "Name": "Charge Rifle",
+      "Category": "AR",
+      "Range": 4,
+      "Recoil": -20,
+      "Spread": -10,
+      "Equip_Time": 10
     },
       {
         "Price_Type": "Coin",
@@ -5188,8 +5350,8 @@
         "Category": "Sniper",
         "Recoil": -40.0,
         "Spread": -40.0,
-        "Fire_Rate": -25.0,
-        "Movement_Speed": -10.0
+        "Fire_Rate": -5.0,
+        "Movement_Speed": -6.0
       },
       {
         "Price_Type": "Coin",
@@ -5257,6 +5419,14 @@
       "Spread": -20,
       "Health": 20,
       "Equip_Time": 100
+    },
+    {
+      "Price_Type": "Limited",
+      "Name": "Witch Shot",
+      "Category": "Sniper",
+      "Reload_Speed": -12,
+      "Movement_Speed": -4,
+      "Health": 6
     },
       {
         "Price_Type": "Coin",
@@ -5694,7 +5864,7 @@
         "Price_Type": "Coin",
         "Name": "Negev",
         "Category": "LMG",
-        "Recoil": -23,
+        "Recoil": -12,
         "Fire_Rate": 4,
         "Movement_Speed": -5,
         "Reload_Speed": 8.0
@@ -5912,6 +6082,14 @@
       "Movement_Speed": -9,
       "Health": 15
     },
+      {
+        "Price_Type": "Limited",
+        "Name": "Hunter",
+        "Category": "BR",
+        "Movement_Speed": 6,
+        "Spread": -14.0,
+        "Recoil": 23.0
+      },
       {
         "Price_Type": "Limited",
         "Name": "Paintball",
@@ -6962,7 +7140,7 @@
         "Detection_Radius": 145.0,
         "Suppression": 0.0,
         "Equip_Time": 0.4,
-"Recoil_Hip_Horizontal": [
+        "Recoil_Hip_Horizontal": [
          -30,
          30
         ],
@@ -6985,8 +7163,8 @@
         "Category": "AR",
         "Firing_Mode": "Auto",
         "Damage": [
-          15.0,
-          10.5
+          14.9,
+          10.4
         ],
         "Dropoff_Studs": [
           175.0,
@@ -7008,12 +7186,12 @@
          113
         ],
         "Recoil_Aim_Horizontal": [
-         -10,
-         10
+         -11,
+         11
         ],
         "Recoil_Aim_Vertical": [
-         46.0,
-         56.5
+         50.6,
+         62.2
         ]
       },
      {
@@ -7053,6 +7231,83 @@
           4.5
         ],
         "Health": 7.0
+      },
+      {
+        "Price_Type": "Robux",
+        "Name": "Frankenstein",
+        "Category": "AR",
+        "Firing_Mode": "Auto",
+        "Damage": [
+          12.0,
+          8.4
+        ],
+        "Dropoff_Studs": [
+          130.0,
+          200.0
+        ],
+        "Fire_Rate": 1600.0,
+        "Hipfire_Spread": 8.0,
+        "ADS_Spread": 0.3,
+        "Time_To_Aim": 0.8,
+        "Detection_Radius": 200.0,
+        "Suppression": 0.5,
+        "Equip_Time": 0.7,
+        "Spin_Up": 0.6,
+        "Recoil_Hip_Horizontal": [
+          -20.0,
+          20.0
+        ],
+        "Recoil_Hip_Vertical": [
+          54.0,
+          75.0
+        ],
+        "Recoil_Aim_Horizontal": [
+          -12.0,
+          12.0
+        ],
+        "Recoil_Aim_Vertical": [
+          32.4,
+          45.0
+        ]
+      },
+      {
+        "Price_Type": "Coin",
+        "Name": "Charge Rifle",
+        "Category": "AR",
+        "Firing_Mode": "Burst",
+        "Damage": [
+          33.0,
+          28.1
+        ],
+        "Dropoff_Studs": [
+          180.0,
+          350.0
+        ],
+        "Fire_Rate": 300.0,
+        "Hipfire_Spread": 2.5,
+        "ADS_Spread": 1.5,
+        "Time_To_Aim": 0.5,
+        "Detection_Radius": 100.0,
+        "Suppression": 0.3,
+        "Equip_Time": 1.0,
+        "Spin_Up": 0.3,
+        "Recoil_Hip_Horizontal": [
+          -10.0,
+          10.0
+        ],
+        "Recoil_Hip_Vertical": [
+          15.0,
+          20.0
+        ],
+        "Recoil_Aim_Horizontal": [
+          -4.0,
+          4.0
+        ],
+        "Recoil_Aim_Vertical": [
+          7.5,
+          10.0
+        ],
+        "Burst": 3
       },
       {
         "Price_Type": "Coin",
@@ -7184,7 +7439,7 @@
         "Fire_Rate": 50.0,
         "Hipfire_Spread": 10.0,
         "ADS_Spread": 0.25,
-        "Time_To_Aim": 0.6,
+        "Time_To_Aim": 0.1,
         "Detection_Radius": 200.0,
         "Suppression": 1.0,
         "Equip_Time": 1.0,
@@ -7588,13 +7843,51 @@
         "Health": 10.0
       },
       {
+        "Price_Type": "Limited",
+        "Name": "Witch Shot",
+        "Category": "Sniper",
+        "Firing_Mode": "Semi",
+        "Damage": [
+          48.0,
+          28.8
+        ],
+        "Dropoff_Studs": [
+          320.0,
+          450.0
+        ],
+        "Fire_Rate": 60.0,
+        "Hipfire_Spread": 0.15,
+        "ADS_Spread": 0.15,
+        "Time_To_Aim": 0.1,
+        "Detection_Radius": 150.0,
+        "Suppression": 0.0,
+        "Equip_Time": 0.5,
+        "Recoil_Hip_Horizontal": [
+          -5.0,
+          5.0
+        ],
+        "Recoil_Hip_Vertical": [
+          43.0,
+          52.0
+        ],
+        "Recoil_Aim_Horizontal": [
+          -5.0,
+          5.0
+        ],
+        "Recoil_Aim_Vertical": [
+          43.0,
+          52.0
+        ],
+        "Movement_Speed_Modifier": 3.0
+      },
+      {
         "Price_Type": "Coin",
         "Name": "MAC-10",
         "Category": "SMG",
         "Firing_Mode": "Auto",
         "Damage": [
-          16,
-          7.9
+          15.5,
+          8.5
         ],
         "Dropoff_Studs": [
           120.0,
@@ -7631,8 +7924,8 @@
         "Category": "SMG",
         "Firing_Mode": "Auto",
         "Damage": [
-          22.5,
-          10.1
+          22.0,
+          9.9
         ],
         "Dropoff_Studs": [
           100.0,
@@ -7901,8 +8194,8 @@
           9.2
         ],
         "Dropoff_Studs": [
-          110.0,
-          140.0
+          120.0,
+          150.0
         ],
         "Fire_Rate": 825.0,
         "Hipfire_Spread": 1.5,
@@ -8659,7 +8952,7 @@
           60.0,
           120.0
         ],
-        "Fire_Rate": 120.0,
+        "Fire_Rate": 140.0,
         "Hipfire_Spread": 4.5,
         "ADS_Spread": 2.7,
         "Time_To_Aim": 0.5,
@@ -9972,7 +10265,7 @@
           36.4
         ],
         "Dropoff_Studs": [
-          120.0,
+          160.0,
           400.0
         ],
         "Fire_Rate": 115.0,
@@ -10305,6 +10598,44 @@
           84.8
         ],
         "Health": 8
+      },
+      {
+        "Price_Type": "Limited",
+        "Name": "Hunter",
+        "Category": "BR",
+        "Firing_Mode": "Bolt Action",
+        "Damage": [
+          54.0,
+          43.2
+        ],
+        "Dropoff_Studs": [
+          210.0,
+          390.0
+        ],
+        "Fire_Rate": 60.0,
+        "Hipfire_Spread": 11.0,
+        "ADS_Spread": 0.145,
+        "Time_To_Aim": 0.5,
+        "Detection_Radius": 210.0,
+        "Suppression": 0.5,
+        "Equip_Time": 0.7,
+        "Recoil_Hip_Horizontal": [
+          -20.0,
+          20.0
+        ],
+        "Recoil_Hip_Vertical": [
+          80.0,
+          93.0
+        ],
+        "Recoil_Aim_Horizontal": [
+          -10.0,
+          10.0
+        ],
+        "Recoil_Aim_Vertical": [
+          40.0,
+          46.5
+        ],
+        "Health": 5.0
       },
       {
         "Price_Type": "Limited",
@@ -11773,7 +12104,7 @@
         "Price_Type": "Coin",
         "Name": "RSH",
         "Category": "Sidearm",
-        "Firing_Mode": "Auto",
+        "Firing_Mode": "Semi",
         "Damage": [
           62.0,
           24.8
@@ -11811,19 +12142,19 @@
         "Price_Type": "Coin",
         "Name": "ULTKR",
         "Category": "Sidearm",
-        "Firing_Mode": "Semi",
+        "Firing_Mode": "Auto",
         "Damage": [
-          62.0,
-          24.8
+          50.0,
+          20.0
         ],
         "Dropoff_Studs": [
-          50.0,
-          100.0
+          40.0,
+          90.0
         ],
-        "Fire_Rate": 35.0,
-        "Hipfire_Spread": 6.0,
-        "ADS_Spread": 0.3,
-        "Time_To_Aim": 1.2,
+        "Fire_Rate": 45.8,
+        "Hipfire_Spread": 0.4,
+        "ADS_Spread": 0.4,
+        "Time_To_Aim": 0.5,
         "Detection_Radius": 300.0,
         "Suppression": 0.0,
         "Equip_Time": 0.9,
@@ -11843,7 +12174,45 @@
          117.0,
          135.0
         ],
-        "Movement_Speed_Modifier": 15.0
+        "Movement_Speed_Modifier": 10.0
+      },
+      {
+        "Price_Type": "Coin",
+        "Name": "Triple Royal",
+        "Category": "Sidearm",
+        "Firing_Mode": "Burst",
+        "Damage": [
+          30.0,
+          0.0
+        ],
+        "Dropoff_Studs": [
+          25.0,
+          75.0
+        ],
+        "Fire_Rate": 1200.0,
+        "Hipfire_Spread": 6.5,
+        "ADS_Spread": 2.5,
+        "Time_To_Aim": 0.45,
+        "Detection_Radius": 150.0,
+        "Suppression": 0.0,
+        "Equip_Time": 0.5,
+        "Recoil_Hip_Horizontal": [
+          -15.0,
+          15.0
+        ],
+        "Recoil_Hip_Vertical": [
+          30.0,
+          45.0
+        ],
+        "Recoil_Aim_Horizontal": [
+          -5.2,
+          5.2
+        ],
+        "Recoil_Aim_Vertical": [
+          10.5,
+          15.7
+        ],
+        "Burst": 3
       }
     ]
   },

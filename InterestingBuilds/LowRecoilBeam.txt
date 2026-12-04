@@ -1,18 +1,46 @@
 ./wggcalc -o InterestingBuilds/LowRecoilBeam.txt -i SMG AR LMG Weird --recoilAimMax 7 --magazineMin 45 --spreadAimMax 0.4 --rangeMin 150 --speedMin 0 --ffm Auto 
 Current top 10 guns are: 
-[ Barrel: Type 99, Magazine: MG15, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
-damage: 16.7481 - 11.8207
+[ Barrel: M870 MCS, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
+damage: 16.8242 - 11.8745
 dropoffStuds: 165.816 - 354.662
-fireRate: 1021.44
+fireRate: 1030.4
+adsSpread: 0.378304
+hipfireSpread: 3.78305
+reloadTime: 7.7
+magazineSize: 90
+health: -12.75
+recoilHipVertical: 14.637 - 16.1007
+recoilAimVertical: 5.12295 - 5.56206
+movementSpeed: 6.45
+TTK: 0.291149 Seconds
+
+[ Barrel: Type 99, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
+damage: 16.7481 - 12.0996
+dropoffStuds: 176.4 - 377.3
+fireRate: 1030.4
 adsSpread: 0.344835
 hipfireSpread: 3.44835
 reloadTime: 7.35
-magazineSize: 53
-health: -15
-recoilHipVertical: 18.081 - 19.8891
-recoilAimVertical: 6.32835 - 6.87078
+magazineSize: 90
+health: -12.75
+recoilHipVertical: 14.637 - 16.1007
+recoilAimVertical: 5.12295 - 5.56206
 movementSpeed: 4.45
-TTK: 0.293703 Seconds
+TTK: 0.291149 Seconds
+
+[ Barrel: MG15, Magazine: Frankenstein, Grip: AWM, Stock: Spas-12, Core: Burton ]
+damage: 14.4795 - 10.0186
+dropoffStuds: 156.996 - 335.797
+fireRate: 1231.33
+adsSpread: 0.373968
+hipfireSpread: 3.73968
+reloadTime: 7.3696
+magazineSize: 90
+health: -5.25
+recoilHipVertical: 17.0932 - 18.8025
+recoilAimVertical: 5.98261 - 6.4954
+movementSpeed: 0.5
+TTK: 0.292367 Seconds
 
 [ Barrel: M870 MCS, Magazine: MG15, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
 damage: 16.8242 - 11.5775
@@ -28,6 +56,34 @@ recoilAimVertical: 6.32835 - 6.87078
 movementSpeed: 6.45
 TTK: 0.293703 Seconds
 
+[ Barrel: Type 99, Magazine: MG15, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
+damage: 16.7481 - 11.8207
+dropoffStuds: 165.816 - 354.662
+fireRate: 1021.44
+adsSpread: 0.344835
+hipfireSpread: 3.44835
+reloadTime: 7.35
+magazineSize: 53
+health: -15
+recoilHipVertical: 18.081 - 19.8891
+recoilAimVertical: 6.32835 - 6.87078
+movementSpeed: 4.45
+TTK: 0.293703 Seconds
+
+[ Barrel: MG42, Magazine: Frankenstein, Grip: Lightning Shot, Stock: Type 2a Nambu, Core: Burton ]
+damage: 14.7 - 10.2104
+dropoffStuds: 151.632 - 324.324
+fireRate: 1223.37
+adsSpread: 0.39758
+hipfireSpread: 3.9758
+reloadTime: 7
+magazineSize: 128
+health: -11.75
+recoilHipVertical: 18.157 - 19.9727
+recoilAimVertical: 6.35494 - 6.89965
+movementSpeed: 0.725
+TTK: 0.294269 Seconds
+
 [ Barrel: Shower, Magazine: Mega Soaker, Grip: M1887, Stock: Type 2a Nambu, Core: QBZ-95 ]
 damage: 16.8322 - 13.8966
 dropoffStuds: 182 - 341.25
@@ -42,6 +98,20 @@ recoilHipVertical: 9.7314 - 11.8167
 recoilAimVertical: 5.35227 - 6.49919
 movementSpeed: 2.375
 TTK: 0.297258 Seconds
+
+[ Barrel: MG15, Magazine: Frankenstein, Grip: M110, Stock: Spas-12, Core: Burton ]
+damage: 14.4795 - 10.0186
+dropoffStuds: 156.996 - 335.797
+fireRate: 1206.7
+adsSpread: 0.355365
+hipfireSpread: 3.55365
+reloadTime: 6.58
+magazineSize: 90
+health: -5.25
+recoilHipVertical: 18.201 - 20.0212
+recoilAimVertical: 6.37037 - 6.9164
+movementSpeed: 0.5
+TTK: 0.298334 Seconds
 
 [ Barrel: MG42, Magazine: P90, Grip: Snake Sniper, Stock: M40, Core: Burton ]
 damage: 14.3325 - 10.0974
@@ -70,74 +140,4 @@ recoilHipVertical: 16.807 - 18.4878
 recoilAimVertical: 5.88247 - 6.38668
 movementSpeed: 0.77
 TTK: 0.299289 Seconds
-
-[ Barrel: MG42, Magazine: P90, Grip: P08 Artillery, Stock: FAL, Core: Burton ]
-damage: 14.3325 - 9.92478
-dropoffStuds: 151.124 - 323.237
-fireRate: 1202.85
-adsSpread: 0.394369
-hipfireSpread: 3.94369
-reloadTime: 3.888
-magazineSize: 50
-health: -7.5
-recoilHipVertical: 18.3889 - 20.2278
-recoilAimVertical: 6.43611 - 6.98778
-movementSpeed: 1.27
-TTK: 0.299289 Seconds
-
-[ Barrel: Type 99, Magazine: MG42, Grip: Type 2a Nambu, Stock: P90, Core: Burton ]
-damage: 16.7481 - 11.5716
-dropoffStuds: 152.434 - 326.039
-fireRate: 999.99
-adsSpread: 0.371529
-hipfireSpread: 3.71529
-reloadTime: 5.775
-magazineSize: 50
-health: -15
-recoilHipVertical: 17.1253 - 18.8378
-recoilAimVertical: 5.99385 - 6.50761
-movementSpeed: 4.1
-TTK: 0.300003 Seconds
-
-[ Barrel: Shower, Magazine: Discharger, Grip: M1887, Stock: USA180, Core: AUG ]
-damage: 16.8309 - 13.3813
-dropoffStuds: 200.784 - 250.98
-pellets: 2
-fireRate: 996.012
-adsSpread: 0.392359
-hipfireSpread: 4.61599
-reloadTime: 5.23125
-magazineSize: 58
-health: 3.5
-recoilHipVertical: 15 - 18.75
-recoilAimVertical: 2.25 - 2.825
-TTK: 0.301201 Seconds
-
-[ Barrel: Shower, Magazine: Discharger, Grip: M1897 Trench Shotgun, Stock: USA180, Core: AUG ]
-damage: 16.8309 - 13.3813
-dropoffStuds: 200.784 - 250.98
-pellets: 2
-fireRate: 996.012
-adsSpread: 0.358241
-hipfireSpread: 4.2146
-reloadTime: 5.90625
-magazineSize: 58
-recoilHipVertical: 22.5 - 28.125
-recoilAimVertical: 3.375 - 4.2375
-movementSpeed: 5.5
-TTK: 0.301201 Seconds
-
-[ Barrel: MG42, Magazine: P90, Grip: AWM, Stock: FC200SH, Core: Burton ]
-damage: 14.3325 - 9.97081
-dropoffStuds: 152.574 - 326.338
-fireRate: 1184.81
-adsSpread: 0.376056
-hipfireSpread: 3.76056
-reloadTime: 4.032
-magazineSize: 50
-health: -7.5
-recoilHipVertical: 16.4268 - 18.0695
-recoilAimVertical: 5.74938 - 6.24218
-movementSpeed: 4.6
-TTK: 0.303847 Seconds
 

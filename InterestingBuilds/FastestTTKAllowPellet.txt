@@ -1,138 +1,135 @@
 ./wggcalc -o InterestingBuilds/FastestTTKAllowPellet.txt -i SMG AR LMG --speedMin 0 --magazineMin 30 --spreadAimMax 0.7 --rangeMin 150 --recoilAimMax 35 --ffm Auto 
 Current top 10 guns are: 
-[ Barrel: Type 99, Magazine: Burton, Grip: Arisaka, Stock: Mas-38, Core: MG42 ]
-damage: 14.3022 - 8.77635
-dropoffStuds: 150 - 325
-fireRate: 1434
-adsSpread: 0.693274
-hipfireSpread: 6.93274
-reloadTime: 4.19501
-magazineSize: 40
-health: 7
-recoilHipVertical: 46.799 - 67.108
-recoilAimVertical: 23.3995 - 33.554
-movementSpeed: 1.125
-TTK: 0.251046 Seconds
-
-[ Barrel: Type 99, Magazine: Burton, Grip: Arisaka, Stock: Type 2a Nambu, Core: MG42 ]
-damage: 14.3022 - 8.77635
-dropoffStuds: 150 - 325
-fireRate: 1434
-adsSpread: 0.607654
-hipfireSpread: 6.07654
-reloadTime: 4.41
-magazineSize: 40
-health: 0.5
-recoilHipVertical: 45.0765 - 64.638
-recoilAimVertical: 22.5382 - 32.319
-movementSpeed: 1.125
-TTK: 0.251046 Seconds
-
-[ Barrel: M1917 WC, Magazine: Graphics Card, Grip: G43, Stock: Speed Coil, Core: BAR ]
-damage: 25.2806 - 14.1497
-dropoffStuds: 180.905 - 352.986
-fireRate: 711.218
-adsSpread: 0.567
-hipfireSpread: 12.6
-reloadTime: 5.175
-magazineSize: 30
-health: 16
-recoilHipVertical: 25.2954 - 37.9431
-recoilAimVertical: 22.7659 - 34.1488
-TTK: 0.253087 Seconds
-
-[ Barrel: Shower, Magazine: Discharger, Grip: M1897 Trench Shotgun, Stock: MG42, Core: RN516 ]
-damage: 16.7056 - 11.1426
-dropoffStuds: 155.75 - 289.25
+[ Barrel: Shower, Magazine: The Chief, Grip: The Chief, Stock: FC200SH, Core: Frankenstein ]
+damage: 14.5163 - 10.9522
+dropoffStuds: 155.792 - 239.68
 pellets: 2
-fireRate: 1178.71
-adsSpread: 0.684872
-hipfireSpread: 10.2731
-reloadTime: 6.49687
-magazineSize: 50
-recoilHipVertical: 34.5 - 42.375
-recoilAimVertical: 17.25 - 21.1875
-movementSpeed: 2.625
-TTK: 0.254515 Seconds
-
-[ Barrel: Shower, Magazine: Discharger, Grip: M1897 Trench Shotgun, Stock: FAL, Core: RN516 ]
-damage: 16.7056 - 11.3652
-dropoffStuds: 161.98 - 300.82
-pellets: 2
-fireRate: 1178.71
-adsSpread: 0.660849
-hipfireSpread: 9.91273
-reloadTime: 5.90625
-magazineSize: 50
-recoilHipVertical: 44.85 - 55.0875
-recoilAimVertical: 22.425 - 27.5437
-movementSpeed: 0.16
-TTK: 0.254515 Seconds
-
-[ Barrel: Shower, Magazine: Discharger, Grip: M1897 Trench Shotgun, Stock: The Chief, Core: RN516 ]
-damage: 16.7056 - 11.1426
-dropoffStuds: 155.75 - 289.25
-pellets: 2
-fireRate: 1178.71
-adsSpread: 0.674336
-hipfireSpread: 10.115
-reloadTime: 5.31562
-magazineSize: 50
-recoilHipVertical: 40.365 - 49.5787
-recoilAimVertical: 20.1825 - 24.7894
-TTK: 0.254515 Seconds
-
-[ Barrel: Shower, Magazine: Discharger, Grip: M1897 Trench Shotgun, Stock: L8, Core: RN516 ]
-damage: 16.7056 - 11.3652
-dropoffStuds: 161.98 - 300.82
-pellets: 2
-fireRate: 1178.71
-adsSpread: 0.699623
-hipfireSpread: 10.4943
-reloadTime: 5.90625
-magazineSize: 50
-recoilHipVertical: 34.5 - 42.375
-recoilAimVertical: 17.25 - 21.1875
-TTK: 0.254515 Seconds
-
-[ Barrel: Shower, Magazine: Discharger, Grip: M1897 Trench Shotgun, Stock: AWM, Core: RN516 ]
-damage: 16.7056 - 11.1426
-dropoffStuds: 155.75 - 289.25
-pellets: 2
-fireRate: 1178.71
-adsSpread: 0.636404
-hipfireSpread: 9.54606
-reloadTime: 5.28609
-magazineSize: 50
-recoilHipVertical: 42.09 - 51.6975
-recoilAimVertical: 21.045 - 25.8488
-TTK: 0.254515 Seconds
-
-[ Barrel: FC200SH, Magazine: Discharger, Grip: The Chief, Stock: P90, Core: Hex Spitter ]
-damage: 25.1526 - 22.8776
-dropoffStuds: 160.18 - 320.36
-pellets: 2
-fireRate: 704.38
-adsSpread: 0.688125
-hipfireSpread: 2.40844
-reloadTime: 4.86
-magazineSize: 50
-recoilHipVertical: 47.385 - 63.18
-recoilAimVertical: 23.6925 - 31.59
-movementSpeed: 0.75
-TTK: 0.255544 Seconds
-
-[ Barrel: L8, Magazine: Discharger, Grip: The Chief, Stock: FC200SH, Core: Hex Spitter ]
-damage: 25.1526 - 22.7508
-dropoffStuds: 153.558 - 307.117
-pellets: 2
-fireRate: 702.108
-adsSpread: 0.57
-hipfireSpread: 1.995
+fireRate: 1720.99
+adsSpread: 0.686377
+hipfireSpread: 18.3034
 reloadTime: 4.5
-magazineSize: 40
-recoilHipVertical: 51.84 - 69.12
-recoilAimVertical: 25.92 - 34.56
+magazineSize: 36
+recoilHipVertical: 23.328 - 32.4
+recoilAimVertical: 13.9968 - 19.44
 movementSpeed: 2
-TTK: 0.256371 Seconds
+TTK: 0.209182 Seconds
+
+[ Barrel: USS Iowa, Magazine: FC200SH, Grip: M1891, Stock: Famas F1, Core: Frankenstein ]
+damage: 14.2894 - 10.6885
+dropoffStuds: 150.8 - 232
+pellets: 2
+fireRate: 1712
+adsSpread: 0.466598
+hipfireSpread: 12.4426
+reloadTime: 4.0951
+magazineSize: 30
+recoilHipVertical: 40.5 - 56.25
+recoilAimVertical: 24.3 - 33.75
+movementSpeed: 0.3
+TTK: 0.21028 Seconds
+
+[ Barrel: FC200SH, Magazine: Drill, Grip: M-16-CQB, Stock: Spas-12, Core: Frankenstein ]
+damage: 11.8548 - 8.85988
+dropoffStuds: 151.045 - 232.378
+fireRate: 2278.09
+adsSpread: 0.59466
+hipfireSpread: 15.8576
+reloadTime: 11.3886
+magazineSize: 76
+health: -8
+recoilHipVertical: 39.42 - 54.75
+recoilAimVertical: 23.652 - 32.85
+movementSpeed: 2
+TTK: 0.210703 Seconds
+
+[ Barrel: FC200SH, Magazine: ECHO11, Grip: FC200SH, Stock: Spas-12, Core: Frankenstein ]
+damage: 14.5188 - 11.0801
+dropoffStuds: 159.76 - 245.784
+fireRate: 1708.57
+adsSpread: 0.43566
+hipfireSpread: 11.6176
+reloadTime: 4.86
+magazineSize: 35
+recoilHipVertical: 39.1473 - 54.3713
+recoilAimVertical: 23.4884 - 32.6227
+movementSpeed: 1.875
+TTK: 0.210703 Seconds
+
+[ Barrel: RN516, Magazine: FC200SH, Grip: M1891, Stock: Famas F1, Core: Frankenstein ]
+damage: 14.5188 - 10.8601
+dropoffStuds: 150.8 - 232
+fireRate: 1694.88
+adsSpread: 0.584454
+hipfireSpread: 15.5854
+reloadTime: 3.9376
+magazineSize: 30
+recoilHipVertical: 40.5 - 56.25
+recoilAimVertical: 24.3 - 33.75
+movementSpeed: 0.3
+TTK: 0.212404 Seconds
+
+[ Barrel: FC200SH, Magazine: Restroom, Grip: Musket, Stock: Fire Flamer, Core: Frankenstein ]
+damage: 14.43 - 10.856
+dropoffStuds: 154.128 - 237.12
+pellets: 2
+fireRate: 1681.59
+adsSpread: 0.553591
+hipfireSpread: 14.7624
+reloadTime: 3.4452
+magazineSize: 35
+recoilHipVertical: 37.179 - 51.6375
+recoilAimVertical: 22.3074 - 30.9825
+TTK: 0.214083 Seconds
+
+[ Barrel: Medal, Magazine: FC200SH, Grip: M1891, Stock: Charge Rifle, Core: Frankenstein ]
+damage: 12.9492 - 9.81653
+dropoffStuds: 156.832 - 241.28
+fireRate: 1960.24
+adsSpread: 0.492874
+hipfireSpread: 13.1433
+reloadTime: 3.68
+magazineSize: 30
+recoilHipVertical: 37.584 - 52.2
+recoilAimVertical: 22.5504 - 31.32
+movementSpeed: 4.3
+TTK: 0.214259 Seconds
+
+[ Barrel: Medal, Magazine: FC200SH, Grip: M1891, Stock: Chauchat, Core: Frankenstein ]
+damage: 12.9492 - 9.686
+dropoffStuds: 150.8 - 232
+fireRate: 1960.24
+adsSpread: 0.602402
+hipfireSpread: 16.0641
+reloadTime: 3.404
+magazineSize: 30
+recoilHipVertical: 38.1713 - 53.0156
+recoilAimVertical: 22.9028 - 31.8094
+movementSpeed: 1.3
+TTK: 0.214259 Seconds
+
+[ Barrel: Medal, Magazine: FC200SH, Grip: M1891, Stock: VSSR, Core: Frankenstein ]
+damage: 12.9492 - 9.73169
+dropoffStuds: 152.911 - 235.248
+fireRate: 1960.24
+adsSpread: 0.613355
+hipfireSpread: 16.3561
+reloadTime: 3.68
+magazineSize: 30
+recoilHipVertical: 37.1142 - 51.5475
+recoilAimVertical: 22.2685 - 30.9285
+movementSpeed: 2.3
+TTK: 0.214259 Seconds
+
+[ Barrel: Medal, Magazine: FC200SH, Grip: M1891, Stock: M60, Core: Frankenstein ]
+damage: 12.9492 - 9.686
+dropoffStuds: 150.8 - 232
+fireRate: 1960.24
+adsSpread: 0.57502
+hipfireSpread: 15.3339
+reloadTime: 3.542
+magazineSize: 30
+recoilHipVertical: 39.933 - 55.4625
+recoilAimVertical: 23.9598 - 33.2775
+movementSpeed: 1.3
+TTK: 0.214259 Seconds
 

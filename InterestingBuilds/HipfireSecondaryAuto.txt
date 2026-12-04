@@ -1,5 +1,90 @@
 ./wggcalc -o InterestingBuilds/HipfireSecondaryAuto.txt -i Sidearm --ffm Auto --spreadHipMax 1 --magazineMin 30 --speedMin 0 --rangeMin 20 
 Current top 10 guns are: 
+[ Barrel: Charge Rifle, Magazine: P08 Artillery, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
+damage: 10.0564 - 5.61147
+dropoffStuds: 20.448 - 97.128
+fireRate: 1368
+adsSpread: 0.372375
+hipfireSpread: 0.91025
+reloadTime: 2.5
+magazineSize: 32
+health: -7.5
+recoilHipVertical: 47.5272 - 66.5381
+recoilAimVertical: 28.5163 - 39.9228
+movementSpeed: 0.25
+TTK: 0.394737 Seconds
+
+[ Barrel: Dominus, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
+damage: 9.163 - 4.998
+dropoffStuds: 20 - 95
+fireRate: 1518.72
+adsSpread: 0.405889
+hipfireSpread: 0.992173
+reloadTime: 7.63
+magazineSize: 128
+health: -5.55
+recoilHipVertical: 54.4496 - 76.2295
+recoilAimVertical: 32.6698 - 45.7377
+movementSpeed: 7.25
+TTK: 0.39507 Seconds
+
+[ Barrel: Charge Rifle, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
+damage: 10.0564 - 5.78243
+dropoffStuds: 21.3 - 101.175
+fireRate: 1356
+adsSpread: 0.372375
+hipfireSpread: 0.91025
+reloadTime: 7
+magazineSize: 128
+health: -5.55
+recoilHipVertical: 50.4977 - 70.6967
+recoilAimVertical: 30.2986 - 42.418
+movementSpeed: 2.25
+TTK: 0.39823 Seconds
+
+[ Barrel: USS Iowa, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
+damage: 10.0102 - 5.46012
+dropoffStuds: 20 - 95
+pellets: 2
+fireRate: 1356
+adsSpread: 0.377552
+hipfireSpread: 0.922905
+reloadTime: 7.28
+magazineSize: 128
+health: -5.55
+recoilHipVertical: 43.911 - 61.4754
+recoilAimVertical: 26.3466 - 36.8852
+movementSpeed: 2.25
+TTK: 0.39823 Seconds
+
+[ Barrel: Car Muffler, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
+damage: 10.0793 - 5.4978
+dropoffStuds: 20 - 95
+fireRate: 1356
+adsSpread: 0.372375
+hipfireSpread: 0.91025
+reloadTime: 7.7
+magazineSize: 128
+health: -20.55
+recoilHipVertical: 53.5714 - 75
+recoilAimVertical: 32.1429 - 45
+movementSpeed: 4.25
+TTK: 0.39823 Seconds
+
+[ Barrel: Charge Rifle, Magazine: MAC-10, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
+damage: 10.0564 - 5.52599
+dropoffStuds: 20.022 - 95.1045
+fireRate: 1348.5
+adsSpread: 0.372375
+hipfireSpread: 0.91025
+reloadTime: 2
+magazineSize: 30
+health: -7.5
+recoilHipVertical: 57.2873 - 80.2021
+recoilAimVertical: 34.3723 - 48.1213
+movementSpeed: 5.55
+TTK: 0.400445 Seconds
+
 [ Barrel: Dominus, Magazine: M3 Grease Gun, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
 damage: 10.0908 - 5.50405
 dropoffStuds: 20 - 95
@@ -14,6 +99,20 @@ recoilAimVertical: 37.886 - 53.0404
 movementSpeed: 8.75
 TTK: 0.401786 Seconds
 
+[ Barrel: AK2D, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
+damage: 10.0793 - 5.4978
+dropoffStuds: 20 - 95
+fireRate: 1342.44
+adsSpread: 0.372375
+hipfireSpread: 0.91025
+reloadTime: 7
+magazineSize: 128
+health: -5.55
+recoilHipVertical: 63.671 - 89.1393
+recoilAimVertical: 38.2026 - 53.4836
+movementSpeed: 2.25
+TTK: 0.402253 Seconds
+
 [ Barrel: P90, Magazine: M3 Grease Gun, Grip: Double Barrel, Stock: None, Core: B17 ]
 damage: 10.011 - 5.52879
 dropoffStuds: 20.3 - 96.425
@@ -27,113 +126,17 @@ recoilAimVertical: 53.6544 - 75.1162
 movementSpeed: 1.375
 TTK: 0.404494 Seconds
 
-[ Barrel: MP18, Magazine: M3 Grease Gun, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
-damage: 11.1124 - 6.25075
+[ Barrel: MP18, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
+damage: 10.0908 - 5.67605
 dropoffStuds: 20.75 - 98.5625
-fireRate: 1176
+fireRate: 1328.88
 adsSpread: 0.372375
 hipfireSpread: 0.91025
-reloadTime: 2.2
-magazineSize: 30
-health: -7.5
-recoilHipVertical: 67.217 - 94.1039
-recoilAimVertical: 40.3302 - 56.4623
-movementSpeed: 3.75
-TTK: 0.408163 Seconds
-
-[ Barrel: P90, Magazine: P90, Grip: M1897 Trench Shotgun, Stock: None, Core: B17 ]
-damage: 8.4513 - 4.80932
-dropoffStuds: 21.0613 - 100.041
-fireRate: 1608.38
-adsSpread: 0.374994
-hipfireSpread: 0.916651
-reloadTime: 3.78
-magazineSize: 50
-recoilHipVertical: 63.18 - 88.452
-recoilAimVertical: 37.908 - 53.0712
-movementSpeed: 4.875
-TTK: 0.41035 Seconds
-
-[ Barrel: Dominus, Magazine: Type 11, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
-damage: 9.163 - 4.998
-dropoffStuds: 20 - 95
-fireRate: 1461.6
-adsSpread: 0.405889
-hipfireSpread: 0.992173
-reloadTime: 2.507
-magazineSize: 30
-health: -17.5
-recoilHipVertical: 57.6526 - 80.7136
-recoilAimVertical: 34.5915 - 48.4282
-movementSpeed: 7.25
-TTK: 0.410509 Seconds
-
-[ Barrel: P90, Magazine: P90, Grip: Quad-Jolly, Stock: None, Core: B17 ]
-damage: 8.4513 - 4.75469
-dropoffStuds: 20.7453 - 98.5403
-fireRate: 1600.83
-adsSpread: 0.357137
-hipfireSpread: 0.873001
-reloadTime: 3.6
-magazineSize: 50
-recoilHipVertical: 42.12 - 58.968
-recoilAimVertical: 25.272 - 35.3808
-movementSpeed: 7.875
-TTK: 0.412286 Seconds
-
-[ Barrel: Quad-Jolly, Magazine: OwenGun, Grip: The Chief, Stock: None, Core: B17 ]
-damage: 10.2727 - 5.68361
-dropoffStuds: 20.056 - 95.266
-pellets: 2
-fireRate: 1308
-adsSpread: 0.382115
-hipfireSpread: 0.934058
-reloadTime: 2.1
-magazineSize: 33
-recoilHipVertical: 40.5 - 56.7
-recoilAimVertical: 24.3 - 34.02
-movementSpeed: 1.5
-TTK: 0.412844 Seconds
-
-[ Barrel: Quad-Jolly, Magazine: OwenGun, Grip: AWM, Stock: None, Core: B17 ]
-damage: 10.0762 - 5.5749
-dropoffStuds: 20.056 - 95.266
-pellets: 2
-fireRate: 1308
-adsSpread: 0.394662
-hipfireSpread: 0.964729
-reloadTime: 2.352
-magazineSize: 33
-recoilHipVertical: 32.4 - 45.36
-recoilAimVertical: 19.44 - 27.216
-movementSpeed: 1.5
-TTK: 0.412844 Seconds
-
-[ Barrel: Quad-Jolly, Magazine: OwenGun, Grip: Type 2a Nambu, Stock: None, Core: B17 ]
-damage: 10.4919 - 5.80486
-dropoffStuds: 20.056 - 95.266
-pellets: 2
-fireRate: 1308
-adsSpread: 0.377552
-hipfireSpread: 0.922905
-reloadTime: 2.1
-magazineSize: 33
-health: -7.5
-recoilHipVertical: 36.9 - 51.66
-recoilAimVertical: 22.14 - 30.996
-movementSpeed: 3.75
-TTK: 0.412844 Seconds
-
-[ Barrel: Quad-Jolly, Magazine: OwenGun, Grip: Snake Sniper, Stock: None, Core: B17 ]
-damage: 10.0762 - 5.79996
-dropoffStuds: 21.0588 - 100.029
-pellets: 2
-fireRate: 1308
-adsSpread: 0.401506
-hipfireSpread: 0.981458
-reloadTime: 2.1
-magazineSize: 33
-recoilHipVertical: 36.6 - 51.24
-recoilAimVertical: 21.96 - 30.744
-TTK: 0.412844 Seconds
+reloadTime: 7
+magazineSize: 128
+health: -5.55
+recoilHipVertical: 57.9625 - 81.1475
+recoilAimVertical: 34.7775 - 48.6885
+movementSpeed: 2.25
+TTK: 0.406357 Seconds
 
