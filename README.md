@@ -3,31 +3,124 @@
 
 ## About
 
-`Data last updated on 28 Dec 2026`<br/>
-`The original README can be found at the original github repo, and in this repo's files`
+`Data last updated on 04 Dec 2026`<br/>
 
-This c++ tool made by theme222 reads data from `Data/FullData.json` and calculates all possible combinations of guns in [Weird Gun Game](https://www.roblox.com/games/94590879393563/). 
-Please note that he and I am not affiliated with the [Redscape Interactive Projects](https://www.roblox.com/communities/35232296/Redscape-Interactive-Projects#!/about)
-group and don't have *direct* access to the source code of the game. If you find any guns that
-have stats that are different from the game please notify me (opacef / @idontreallycare) on discord or open an issue here on github.
-
-This fork exists as a hub for me (opacef / @idontreallycare) to document my personal additions.
+This c++ tool reads data from `Data/FullData.json` and calculates all possible combinations of guns in [Weird Gun Game](https://www.roblox.com/games/94590879393563/). 
+Please note that I am not affiliated with the [Redscape Interactive Projects](https://www.roblox.com/communities/35232296/Redscape-Interactive-Projects#!/about)
+group and don't have *direct* access to the source code of the game. This is
+purely a personal project in my attempt to learn c++. Any interesting builds
+will be updated in the `InterestingBuilds` folder. If you find any guns that
+have stats that are different from the game please notify me (@theme222) or
+opacef (@idontreallycare) on discord or open an issue here on github.
 
 ## Dataset
-
-Currently data is maintained through direct additions and changes to the fulldata.json file, an update to the spreadsheet is in the works
 
 Previously data was read from a list of .txt files that contained the partlist
 originally provided by @zyadak. This was then verified later by reading roblox
 memory using @emma.5829's script. The data was merged with @spiderkitty410's
 google sheet which you can find
-[here](https://docs.google.com/spreadsheets/d/1Kc9aME3xlUC_vV5dFRe457OchqUOrwuiX_pQykjCF68/edit?gid=911413911#gid=911413911).
+[here](https://docs.google.com/spreadsheets/d/1Kc9aME3xlUC_vV5dFRe457OchqUOrwuiX_pQykjCF68/edit?gid=911413911#gid=911413911)
 This sheet that was previously maintained by @mncastorm has unfortunately gone inactive.
+A new independent maintainer for a separate (private) sheet is opacef (@idontreallycare).
 
 ## Usage
 
 **WeirdGunGameCalc has been adapted to run on the web! Try it out [here](https://wggcalc.tongsima.com)!**
-Personal documentation on using and installing the website version https://docs.google.com/document/d/1Y8lnxPUA-4WuLCav6WL2sPEz-sDkEDgjZRrirjJdwn0/edit?usp=sharing
+
+*Following line this will be information on the installation of the CLI version of wggcalc.*
+
+If you are unfamilliar with programmer *slang* and want the easy step by step guide go [here](https://scribehow.com/shared/How_to_Download_and_Run_Weird_Gun_Game_Calculator__5Ys-2XhCR5-tHUvSz9-y_g)
+
+Download (or clone) this repository and get the [latest
+release](https://github.com/theme222/WeirdGunGameCalc/releases) that corresponds
+to your operating system (Currently only supported on Linux and Windows) and
+place it in the directory of the repository. Run the binary / executable on
+the command line by running `./wggcalc` or `wggcalc.exe` depending on your
+operating system. Provide filters as flags by adding `--<filter_name> <value>`
+to the command. To test if you installed it correctly, run it with `--testInstall`.
+
+Filters can contain both a minimum amount and a maximum amount. They can be added in 2 ways:
+1. Using the `--<filter_name> <min value> <max value>` flag.
+2. Using the `--<filter_name><min or max> <value>` flag.
+
+*The qoutes are required for parts that contain spaces or special characters.*
+You may also force a specific part type using this syntax `--force<part type> "<part name (CASE SENSITIVE)>"`
+You may ban parts by using this syntax `--ban<part type> "<partname (CASE SENSITIVE)>" "<part2>" "<part3>" ...`
+
+You can also look for some example commands that I use to fill the
+`InterestingBuilds` directory in the `Commands.sh` file.
+
+This is the full list of flags supported:
+```sh
+# Result of Calculator --help 
+OPTIONS:
+  -h, --help                            Print this help message and exit 
+  -v, --version                         Display the current version and exit. 
+
+INPUT / OUTPUT:
+  -d, --dir TEXT:DIR                    Path to the directory containing the json file (Default: Data) 
+  -o, --output TEXT                     Path to the output file (Default: Results.txt) 
+
+GENERAL:
+  -t, --threads UINT:UINT in [1 - 64]   Number of threads to use (Default: AUTODETECT) 
+  -s, --sort TEXT                       Sorting type (TTK DAMAGE DAMAGEEND FIRERATE PELLETS SPREADAIM 
+                                        SPREADHIP RECOILAIM RECOILHIP HEALTH RANGE RANGEEND 
+                                        DETECTIONRADIUS TIMETOAIM BURST SPEED MAGAZINE RELOAD DPS) 
+                                        (Default: TTK) 
+  -n, --number UINT                     Number of top guns to display (Default: 10) 
+  -m, --method TEXT                     Method to use for calculation (BRUTEFORCE, PRUNE, DYNAMICPRUNE) 
+                                        (Default: DYNAMICPRUNE) 
+  -i, --include TEXT ...                Categories to include in the calculation (AR, Sniper, LMG, SMG, 
+                                        Shotgun, Weird) 
+  -p, --priority TEXT                   Sort direction priority (HIGHEST, LOWEST) (Default: AUTO) 
+  --mh, --defaultMaxHealth INT          Set the player max health for TTK calculation (Default: 100) 
+
+TESTING:
+    --detailed                          Display all stats of the gun including irrelevant ones 
+    --debug                             Enter debug mode (also does --detailed) 
+    --testInstall                       Test the current installation and attempt to read from data 
+                                        files. 
+
+FORCE / BAN PARTS:
+    --fb, --forceBarrel TEXT ...        Force the calculator to use a list of barrels 
+    --fm, --forceMagazine TEXT ...      Force the calculator to use a list of magazines 
+    --fg, --forceGrip TEXT ...          Force the calculator to use a list of grips 
+    --fs, --forceStock TEXT ...         Force the calculator to use a list of stocks 
+    --fc, --forceCore TEXT ...          Force the calculator to use a list of cores 
+    --bb, --banBarrel TEXT ...          Ban the calculator from using a list of barrels 
+    --bm, --banMagazine TEXT ...        Ban the calculator from using a list of magazines 
+    --bg, --banGrip TEXT ...            Ban the calculator from using a list of grips 
+    --bs, --banStock TEXT ...           Ban the calculator from using a list of stocks 
+    --bc, --banCore TEXT ...            Ban the calculator from using a list of cores 
+    --banPriceType TEXT ...             Ban the calculator from using a part / core with a
+                                        cost type (COIN, WC, ROBUX, LIMITED, SPECIAL)
+    --ffm --forceFiringMode             Force the calculator to use a list of firing modes
+    --bfm --banFiringMode               Ban the calculator from using a list of firing modes
+    
+# Filters here also contain a min and max version (removed for brevity). 
+# For example --speed -> --speedMin --speedMax
+--damage, --damageStart [FLOAT,FLOAT] Damage range to filter (START)
+--damageEnd             [FLOAT,FLOAT] Damage range to filter (END)
+--magazine              [FLOAT,FLOAT] Size of magazine to filter
+--spreadHip             [FLOAT,FLOAT] Spread range to filter (HIP)
+--spreadAim             [FLOAT,FLOAT] Spread range to filter (AIM)
+--recoilHip             [FLOAT,FLOAT] Recoil range to filter (HIP)
+--recoilAim             [FLOAT,FLOAT] Recoil range to filter (AIM)
+--speed                 [FLOAT,FLOAT] Movement speed range to filter
+--fireRate              [FLOAT,FLOAT] Fire rate range to filter
+--health                [FLOAT,FLOAT] Health range to filter
+--pellet                [FLOAT,FLOAT] Pellet range to filter
+--timeToAim             [FLOAT,FLOAT] Time to aim range to filter
+--reload                [FLOAT,FLOAT] Reload time to filter
+--detectionRadius       [FLOAT,FLOAT] Detection radius range to filter
+--range, --rangeStart   [FLOAT,FLOAT] Dropoff studs range to filter (START)
+--rangeEnd              [FLOAT,FLOAT] Dropoff studs range to filter (END)
+--burst                 [FLOAT,FLOAT] Burst range to filter
+--TTK                   [FLOAT,FLOAT] TTK range to filter
+--TTKEnd                [FLOAT,FLOAT] TTK end range to filter
+--DPS                   [FLOAT,FLOAT] DPS range to filter
+--DPSEnd                [FLOAT,FLOAT] DPS end range to filter
+```
 
 ## Compile from source
 ### Prerequisites
