@@ -6,13 +6,11 @@
 `Data last updated on 28 Dec 2026`<br/>
 `The original README can be found at the original github repo, and in this repo's files`
 
-This c++ tool reads data from `Data/FullData.json` and calculates all possible combinations of guns in [Weird Gun Game](https://www.roblox.com/games/94590879393563/). 
-Please note that I am not affiliated with the [Redscape Interactive Projects](https://www.roblox.com/communities/35232296/Redscape-Interactive-Projects#!/about)
-group and don't have *direct* access to the source code of the game. This is
-purely a personal project in my attempt to learn c++. Any interesting builds
-will be updated in the `InterestingBuilds` folder. If you find any guns that
-have stats that are different from the game please notify me (@theme222) or
-opacef (@idontreallycare) on discord or open an issue here on github.
+This c++ tool made by theme222 reads data from `Data/FullData.json` and calculates all possible combinations of guns in [Weird Gun Game](https://www.roblox.com/games/94590879393563/). 
+Please note that he and I am not affiliated with the [Redscape Interactive Projects](https://www.roblox.com/communities/35232296/Redscape-Interactive-Projects#!/about)
+group and don't have *direct* access to the source code of the game. If you find any guns that
+have stats that are different from the game please notify me opacef (@idontreallycare) 
+on discord or open an issue here on github.
 
 This fork exists as a hub for me (opacef / @idontreallycare) to document my personal additions.
 
