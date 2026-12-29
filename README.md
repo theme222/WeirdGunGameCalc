@@ -21,12 +21,13 @@ Previously data was read from a list of .txt files that contained the partlist
 originally provided by @zyadak. This was then verified later by reading roblox
 memory using @emma.5829's script. The data was merged with @spiderkitty410's
 google sheet which you can find
-[here](https://docs.google.com/spreadsheets/d/1Kc9aME3xlUC_vV5dFRe457OchqUOrwuiX_pQykjCF68/edit?gid=911413911#gid=911413911)
+[here](https://docs.google.com/spreadsheets/d/1Kc9aME3xlUC_vV5dFRe457OchqUOrwuiX_pQykjCF68/edit?gid=911413911#gid=911413911).
 This sheet that was previously maintained by @mncastorm has unfortunately gone inactive.
 
 ## Usage
 
 **WeirdGunGameCalc has been adapted to run on the web! Try it out [here](https://wggcalc.tongsima.com)!**
+
 
 *Following line this will be information on the installation of the CLI version of wggcalc.*
 
