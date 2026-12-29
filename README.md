@@ -13,7 +13,11 @@ will be updated in the `InterestingBuilds` folder. If you find any guns that
 have stats that are different from the game please notify me (@theme222) or
 opacef (@idontreallycare) on discord or open an issue here on github.
 
+This fork exists as a hub for me (opacef / @idontreallycare) to document my personal additions.
+
 ## Dataset
+
+Currently data is maintained through direct additions and changes to the fulldata.json file, an update to the spreadsheet is in the works
 
 Previously data was read from a list of .txt files that contained the partlist
 originally provided by @zyadak. This was then verified later by reading roblox
@@ -21,7 +25,6 @@ memory using @emma.5829's script. The data was merged with @spiderkitty410's
 google sheet which you can find
 [here](https://docs.google.com/spreadsheets/d/1Kc9aME3xlUC_vV5dFRe457OchqUOrwuiX_pQykjCF68/edit?gid=911413911#gid=911413911)
 This sheet that was previously maintained by @mncastorm has unfortunately gone inactive.
-A new independent maintainer for a separate (private) sheet is opacef (@idontreallycare).
 
 ## Usage
 
