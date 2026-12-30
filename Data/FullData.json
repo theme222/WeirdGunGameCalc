@@ -313,6 +313,15 @@
       "Recoil": 100,
       "Reload_Speed": 10
     },
+     {
+        "Price_Type": "Limited",
+        "Name": "RDB rifle",
+        "Category": "AR",
+        "Damage": 2.0,
+        "Fire_Rate": 4.0,
+        "Range": 4.0,
+        "Spread": 10.0
+      },
     {
       "Price_Type": "Limited",
       "Name": "Flash Freezer",
@@ -1252,7 +1261,7 @@
       },
     {
       "Price_Type": "Limited",
-      "Name": "snowlobber",
+      "Name": "SnowLobber",
       "Category": "BR",
       "Damage": 18,
       "Range": -6,
@@ -2162,6 +2171,16 @@
       "Fire_Rate": -5,
       "Spin_Up": 0.15
     },
+      {
+        "Price_Type": "Limited",
+        "Name": "RDB rifle",
+        "Category": "AR",
+        "Magazine_Size": 25.0,
+        "Reload_Time": 2.7,
+        "Fire_Rate": 8.0,
+        "Range": -5.0,
+        "Recoil": 10.0
+      },
     {
       "Price_Type": "Limited",
       "Name": "Flash Freezer",
@@ -4016,6 +4035,13 @@
       "Reload_Speed": -12,
       "Spread": -10
     },
+      {
+        "Price_Type": "Limited",
+        "Name": "RDB rifle",
+        "Category": "AR",
+        "Recoil": -10.0,
+        "Reload_Speed": -8.0
+      },
     {
       "Price_Type": "Limited",
       "Name": "Flash Freezer",
@@ -4642,7 +4668,7 @@
       "Reload_Speed": -15,
       "Fire_Rate": 2.5,
       "Movement_Speed": -2.5
-    }
+    },
       {
         "Price_Type": "Coin",
         "Name": "M1Garand",
@@ -5404,6 +5430,13 @@
       "Spread": -10,
       "Equip_Time": 10
     },
+      {
+        "Price_Type": "Limited",
+        "Name": "RDB rifle",
+        "Category": "AR",
+        "Recoil": -18.0,
+        "Reload_Speed": 9.0
+      },
     {
       "Price_Type": "Limited",
       "Name": "Flash Freezer",
@@ -6218,7 +6251,7 @@
       },
     {
       "Price_Type": "Limited",
-      "Name": "Snowlobber",
+      "Name": "SnowLobber",
       "Category": "BR",
       "Recoil": -26,
       "Movement_Speed": -3.5
@@ -7441,6 +7474,43 @@
           10.0
         ],
         "Burst": 3
+      },
+     {
+        "Price_Type": "Limited",
+        "Name": "RDB rifle",
+        "Category": "AR",
+        "Firing_Mode": "Semi",
+        "Damage": [
+          25.0,
+          20.0
+        ],
+        "Dropoff_Studs": [
+          170.0,
+          340.0
+        ],
+        "Fire_Rate": 500.0,
+        "Hipfire_Spread": 3.7,
+        "ADS_Spread": 0.18,
+        "Time_To_Aim": 0.65,
+        "Detection_Radius": 110.0,
+        "Suppression": 0.3,
+        "Equip_Time": 0.7,
+        "Recoil_Hip_Horizontal": [
+          -3.0,
+          3.0
+        ],
+        "Recoil_Hip_Vertical": [
+          7.0,
+          9.0
+        ],
+        "Recoil_Aim_Horizontal": [
+          -1.0,
+          1.0
+        ],
+        "Recoil_Aim_Vertical": [
+          2.4,
+          3.1
+        ]
       },
       {
         "Price_Type": "Limited",
