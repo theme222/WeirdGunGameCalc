@@ -14,6 +14,20 @@ recoilAimVertical: 6.71408 - 7.38549
 movementSpeed: -9.5
 TTK: 0.203532 Seconds
 
+[ Barrel: Sleigher Gatling, Magazine: FC200SH, Grip: M1891, Stock: Dragunov, Core: SKS ]
+damage: 34.304 - 23.0567
+dropoffStuds: 155.438 - 478.272
+fireRate: 589.486
+adsSpread: 0.343616
+hipfireSpread: 6.87232
+reloadTime: 4.048
+magazineSize: 30
+health: 5
+recoilHipVertical: 13.6 - 14.96
+recoilAimVertical: 6.8 - 7.48
+movementSpeed: -6.1
+TTK: 0.203567 Seconds
+
 [ Barrel: M40, Magazine: FAL, Grip: AUTO-12, Stock: M1919 .30 Cal, Core: SKS ]
 damage: 33.792 - 22.8282
 dropoffStuds: 152.896 - 470.45
@@ -42,101 +56,87 @@ recoilAimVertical: 6.74304 - 7.41734
 movementSpeed: -9
 TTK: 0.209785 Seconds
 
-[ Barrel: FAL, Magazine: Burton, Grip: M1891, Stock: Dragunov, Core: SKS ]
-damage: 33.4112 - 21.9792
-dropoffStuds: 150.202 - 462.16
-fireRate: 570.758
-adsSpread: 0.257712
-hipfireSpread: 5.15424
-reloadTime: 5.313
-magazineSize: 40
+[ Barrel: Sleigher Gatling, Magazine: FC200SH, Grip: M-16-CQB, Stock: M1Garand, Core: SKS ]
+damage: 34.304 - 23.0691
+dropoffStuds: 155.872 - 479.608
+fireRate: 571.9
+adsSpread: 0.26432
+hipfireSpread: 5.2864
+reloadTime: 3.552
+magazineSize: 30
 health: 5
-recoilHipVertical: 13.6 - 14.96
-recoilAimVertical: 6.8 - 7.48
-movementSpeed: -4.6
-TTK: 0.210247 Seconds
+recoilHipVertical: 13.4848 - 14.8333
+recoilAimVertical: 6.7424 - 7.41664
+movementSpeed: -8.5
+TTK: 0.209827 Seconds
 
-[ Barrel: FC200SH, Magazine: Drill, Grip: Musket, Stock: Dragunov, Core: SKS ]
-damage: 33.6201 - 22.3947
-dropoffStuds: 153.234 - 471.488
-fireRate: 569.114
-adsSpread: 0.5236
-hipfireSpread: 10.472
-reloadTime: 12.4146
-magazineSize: 108
-health: -3
-recoilHipVertical: 13.6 - 14.96
-recoilAimVertical: 6.8 - 7.48
-movementSpeed: 3
-TTK: 0.210854 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: M-16-CQB, Stock: Chauchat, Core: SKS ]
-damage: 33.792 - 23.4881
-dropoffStuds: 162.669 - 500.52
-fireRate: 566.913
-adsSpread: 0.1826
-hipfireSpread: 3.652
-reloadTime: 2.0313
-magazineSize: 20
+[ Barrel: Sleigher Gatling, Magazine: FC200SH, Grip: Drill, Stock: Charge Rifle, Core: SKS ]
+damage: 34.304 - 22.7217
+dropoffStuds: 151.332 - 465.638
+fireRate: 571.9
+adsSpread: 0.243174
+hipfireSpread: 4.86349
+reloadTime: 3.328
+magazineSize: 30
 health: 5
-recoilHipVertical: 13.242 - 14.5662
-recoilAimVertical: 6.621 - 7.2831
-movementSpeed: -5.5
-TTK: 0.211673 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: Slugger, Stock: Chauchat, Core: SKS ]
-damage: 33.792 - 23.1475
-dropoffStuds: 157.625 - 485
-fireRate: 566.913
-adsSpread: 0.211816
-hipfireSpread: 4.23632
-reloadTime: 1.83
-magazineSize: 20
-health: 5
-recoilHipVertical: 13.3433 - 14.6777
-recoilAimVertical: 6.67167 - 7.33884
-movementSpeed: -5.5
-TTK: 0.211673 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: Hecate II, Stock: Chauchat, Core: SKS ]
-damage: 33.792 - 23.1475
-dropoffStuds: 157.625 - 485
-fireRate: 566.913
-adsSpread: 0.167079
-hipfireSpread: 3.34158
-reloadTime: 1.9764
-magazineSize: 20
-health: 5
-recoilHipVertical: 13.3011 - 14.6312
-recoilAimVertical: 6.65056 - 7.31561
-movementSpeed: -9.5
-TTK: 0.211673 Seconds
-
-[ Barrel: M40, Magazine: FAL, Grip: VSSR, Stock: Chauchat, Core: SKS ]
-damage: 33.792 - 23.3285
-dropoffStuds: 160.305 - 493.245
-fireRate: 566.913
-adsSpread: 0.204512
-hipfireSpread: 4.09024
-reloadTime: 1.83
-magazineSize: 20
-health: 5
-recoilHipVertical: 12.5833 - 13.8416
-recoilAimVertical: 6.29164 - 6.9208
+recoilHipVertical: 13.608 - 14.9688
+recoilAimVertical: 6.804 - 7.4844
 movementSpeed: -7.5
-TTK: 0.211673 Seconds
+TTK: 0.209827 Seconds
 
-[ Barrel: M40, Magazine: FAL, Grip: Mega Soaker, Stock: Chauchat, Core: SKS ]
-damage: 33.792 - 23.1475
-dropoffStuds: 157.625 - 485
-fireRate: 566.913
-adsSpread: 0.204512
-hipfireSpread: 4.09024
-reloadTime: 1.83
-magazineSize: 20
+[ Barrel: Sleigher Gatling, Magazine: FC200SH, Grip: Banana, Stock: Charge Rifle, Core: SKS ]
+damage: 34.304 - 22.7217
+dropoffStuds: 151.332 - 465.638
+fireRate: 571.9
+adsSpread: 0.279651
+hipfireSpread: 5.59301
+reloadTime: 3.2
+magazineSize: 30
 health: 5
-recoilHipVertical: 12.8366 - 14.1203
-recoilAimVertical: 6.41831 - 7.06015
-movementSpeed: -3.5
-TTK: 0.211673 Seconds
+recoilHipVertical: 13.44 - 14.784
+recoilAimVertical: 6.72 - 7.392
+movementSpeed: -2.5
+TTK: 0.209827 Seconds
+
+[ Barrel: Sleigher Gatling, Magazine: FC200SH, Grip: M-16-CQB, Stock: RDB rifle, Core: SKS ]
+damage: 34.304 - 22.7217
+dropoffStuds: 151.332 - 465.638
+fireRate: 571.9
+adsSpread: 0.26432
+hipfireSpread: 5.2864
+reloadTime: 3.87168
+magazineSize: 30
+health: 5
+recoilHipVertical: 13.4221 - 14.7643
+recoilAimVertical: 6.71104 - 7.38214
+movementSpeed: -7.5
+TTK: 0.209827 Seconds
+
+[ Barrel: Sleigher Gatling, Magazine: FC200SH, Grip: Mega Soaker, Stock: M1Garand, Core: SKS ]
+damage: 34.304 - 22.6977
+dropoffStuds: 151.039 - 464.736
+fireRate: 571.9
+adsSpread: 0.296038
+hipfireSpread: 5.92077
+reloadTime: 3.2
+magazineSize: 30
+health: 5
+recoilHipVertical: 13.072 - 14.3792
+recoilAimVertical: 6.536 - 7.1896
+movementSpeed: -6.5
+TTK: 0.209827 Seconds
+
+[ Barrel: Sleigher Gatling, Magazine: FC200SH, Grip: Mega Soaker, Stock: Charge Rifle, Core: SKS ]
+damage: 34.304 - 22.7217
+dropoffStuds: 151.332 - 465.638
+fireRate: 571.9
+adsSpread: 0.272355
+hipfireSpread: 5.44711
+reloadTime: 3.2
+magazineSize: 30
+health: 5
+recoilHipVertical: 12.768 - 14.0448
+recoilAimVertical: 6.384 - 7.0224
+movementSpeed: -5.5
+TTK: 0.209827 Seconds
 

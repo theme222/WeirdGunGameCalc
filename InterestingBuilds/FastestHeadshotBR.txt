@@ -14,7 +14,21 @@ recoilAimVertical: 63.8485 - 76.6182
 movementSpeed: 0.0999999
 TTK: 0.496894 Seconds
 
-[ Barrel: Charge Rifle, Magazine: Scar H, Grip: Hunter, Stock: FAL, Core: M110 ]
+[ Barrel: AWM, Magazine: Scar H, Grip: Type 2a Nambu, Stock: M870 Breacher, Core: M110 ]
+damage: 67.5565 - 51.8187
+dropoffStuds: 200.244 - 500.61
+fireRate: 118.45
+adsSpread: 0.13875
+hipfireSpread: 3.46874
+reloadTime: 3.96
+magazineSize: 20
+health: -0.5
+recoilHipVertical: 117.715 - 141.258
+recoilAimVertical: 70.6289 - 84.7547
+movementSpeed: 0.0999999
+TTK: 0.506543 Seconds
+
+[ Barrel: Charge Rifle, Magazine: Scar H, Grip: Winchester, Stock: FAL, Core: M110 ]
 damage: 69.888 - 53.5791
 dropoffStuds: 201.398 - 503.496
 fireRate: 118.45
@@ -42,7 +56,7 @@ recoilAimVertical: 37.1306 - 44.5568
 movementSpeed: 0.0999999
 TTK: 0.506543 Seconds
 
-[ Barrel: Charge Rifle, Magazine: Scar H, Grip: Winchester, Stock: FAL, Core: M110 ]
+[ Barrel: Charge Rifle, Magazine: Scar H, Grip: Hunter, Stock: FAL, Core: M110 ]
 damage: 69.888 - 53.5791
 dropoffStuds: 201.398 - 503.496
 fireRate: 118.45
@@ -54,20 +68,6 @@ health: 7
 recoilHipVertical: 77.8334 - 93.4001
 recoilAimVertical: 46.7001 - 56.0401
 movementSpeed: 0.2
-TTK: 0.506543 Seconds
-
-[ Barrel: AWM, Magazine: Scar H, Grip: Type 2a Nambu, Stock: M870 Breacher, Core: M110 ]
-damage: 67.5565 - 51.8187
-dropoffStuds: 200.244 - 500.61
-fireRate: 118.45
-adsSpread: 0.13875
-hipfireSpread: 3.46874
-reloadTime: 3.96
-magazineSize: 20
-health: -0.5
-recoilHipVertical: 117.715 - 141.258
-recoilAimVertical: 70.6289 - 84.7547
-movementSpeed: 0.0999999
 TTK: 0.506543 Seconds
 
 [ Barrel: AWM, Magazine: Scar H, Grip: M2-Browning, Stock: Sten gun, Core: M110 ]

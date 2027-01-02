@@ -28,6 +28,35 @@ recoilAimVertical: 19.9134 - 26.5512
 movementSpeed: 0.16
 TTK: 0.244695 Seconds
 
+[ Barrel: Shower, Magazine: Discharger, Grip: The Chief, Stock: Spas-12, Core: RN516 ]
+damage: 17.0921 - 11.2476
+dropoffStuds: 152.635 - 283.465
+pellets: 2
+fireRate: 1224.98
+adsSpread: 0.63821
+hipfireSpread: 9.57316
+reloadTime: 5.625
+magazineSize: 35
+recoilHipVertical: 31.05 - 38.1375
+recoilAimVertical: 17.0775 - 20.9925
+movementSpeed: 2.8
+TTK: 0.244902 Seconds
+
+[ Barrel: Shower, Magazine: Discharger, Grip: Type 2a Nambu, Stock: Spas-12, Core: RN516 ]
+damage: 17.2788 - 11.3705
+dropoffStuds: 152.635 - 283.465
+pellets: 2
+fireRate: 1224.98
+adsSpread: 0.704159
+hipfireSpread: 10.5624
+reloadTime: 5.625
+magazineSize: 35
+health: -7.5
+recoilHipVertical: 28.29 - 34.7475
+recoilAimVertical: 15.5595 - 19.1265
+movementSpeed: 5.05
+TTK: 0.244902 Seconds
+
 [ Barrel: FC200SH, Magazine: Discharger, Grip: The Chief, Stock: Malyuk, Core: Hex Spitter ]
 damage: 25.1526 - 22.7515
 dropoffStuds: 152.19 - 304.38
@@ -40,6 +69,20 @@ magazineSize: 42
 recoilHipVertical: 40.5 - 54
 recoilAimVertical: 20.25 - 27
 TTK: 0.246296 Seconds
+
+[ Barrel: Charge Rifle, Magazine: Discharger, Grip: Broza, Stock: FAL, Core: Hex Spitter ]
+damage: 25.3 - 22.8736
+dropoffStuds: 152.724 - 305.448
+pellets: 2
+fireRate: 727.056
+adsSpread: 0.784
+hipfireSpread: 2.744
+reloadTime: 4.77
+magazineSize: 50
+recoilHipVertical: 44.85 - 59.8
+recoilAimVertical: 22.425 - 29.9
+movementSpeed: 2.16
+TTK: 0.247574 Seconds
 
 [ Barrel: Charge Rifle, Magazine: Discharger, Grip: Lancer, Stock: FAL, Core: Hex Spitter ]
 damage: 25.3 - 22.8736
@@ -56,19 +99,19 @@ recoilAimVertical: 22.425 - 29.9
 movementSpeed: 0.16
 TTK: 0.247574 Seconds
 
-[ Barrel: Charge Rifle, Magazine: Discharger, Grip: Broza, Stock: FAL, Core: Hex Spitter ]
-damage: 25.3 - 22.8736
-dropoffStuds: 152.724 - 305.448
+[ Barrel: Charge Rifle, Magazine: Discharger, Grip: AWM, Stock: P90, Core: Hex Spitter ]
+damage: 25.3 - 22.9052
+dropoffStuds: 154.56 - 309.119
 pellets: 2
-fireRate: 727.056
-adsSpread: 0.784
-hipfireSpread: 2.744
-reloadTime: 4.77
+fireRate: 726.165
+adsSpread: 0.744093
+hipfireSpread: 2.60432
+reloadTime: 5.04
 magazineSize: 50
-recoilHipVertical: 44.85 - 59.8
-recoilAimVertical: 22.425 - 29.9
-movementSpeed: 2.16
-TTK: 0.247574 Seconds
+recoilHipVertical: 43.5942 - 58.1256
+recoilAimVertical: 21.7971 - 29.0628
+movementSpeed: 0.75
+TTK: 0.247878 Seconds
 
 [ Barrel: Charge Rifle, Magazine: Discharger, Grip: AUG, Stock: P90, Core: Hex Spitter ]
 damage: 25.3 - 22.9052
@@ -98,46 +141,4 @@ recoilHipVertical: 49.6489 - 66.1986
 recoilAimVertical: 24.8245 - 33.0993
 movementSpeed: 3
 TTK: 0.247878 Seconds
-
-[ Barrel: Charge Rifle, Magazine: Discharger, Grip: AWM, Stock: P90, Core: Hex Spitter ]
-damage: 25.3 - 22.9052
-dropoffStuds: 154.56 - 309.119
-pellets: 2
-fireRate: 726.165
-adsSpread: 0.744093
-hipfireSpread: 2.60432
-reloadTime: 5.04
-magazineSize: 50
-recoilHipVertical: 43.5942 - 58.1256
-recoilAimVertical: 21.7971 - 29.0628
-movementSpeed: 0.75
-TTK: 0.247878 Seconds
-
-[ Barrel: Charge Rifle, Magazine: Discharger, Grip: AR-8X, Stock: P90, Core: Hex Spitter ]
-damage: 25.3 - 22.9052
-dropoffStuds: 154.56 - 309.119
-pellets: 2
-fireRate: 726.165
-adsSpread: 0.7707
-hipfireSpread: 2.69745
-reloadTime: 4.5
-magazineSize: 50
-recoilHipVertical: 48.8416 - 65.1222
-recoilAimVertical: 24.4208 - 32.5611
-movementSpeed: 2.25
-TTK: 0.247878 Seconds
-
-[ Barrel: Charge Rifle, Magazine: Discharger, Grip: FG-42, Stock: FC200SH, Core: Hex Spitter ]
-damage: 25.3 - 22.9495
-dropoffStuds: 157.13 - 314.259
-pellets: 2
-fireRate: 724.575
-adsSpread: 0.76
-hipfireSpread: 2.66
-reloadTime: 4.635
-magazineSize: 50
-recoilHipVertical: 30.636 - 40.848
-recoilAimVertical: 15.318 - 20.424
-movementSpeed: 2
-TTK: 0.248421 Seconds
 

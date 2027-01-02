@@ -1,19 +1,5 @@
 ./wggcalc -o InterestingBuilds/Shotgun.txt -i Shotgun --sort FIRERATE --damageMin 140 --speedMin 0 --magazineMin 10 --spreadAimMax 1.8 --rangeMin 80 --bfm Auto 
 Current top 10 guns are: 
-[ Barrel: Chauchat, Magazine: BAR, Grip: The Chief, Stock: Pancake Hammer, Core: Auto-5 ]
-damage: 145.008 - 50.7164
-dropoffStuds: 80.2988 - 153.906
-pellets: 8
-fireRate: 136.136
-adsSpread: 1.76282
-hipfireSpread: 5.87606
-reloadTime: 4
-magazineSize: 20
-health: 8
-recoilHipVertical: 104.625 - 183.094
-recoilAimVertical: 41.85 - 73.2375
-movementSpeed: 0.5
-
 [ Barrel: Chauchat, Magazine: BAR, Grip: Pancake Hammer, Stock: Pancake Hammer, Core: Auto-5 ]
 damage: 142.025 - 49.6732
 dropoffStuds: 80.2988 - 153.906
@@ -26,6 +12,20 @@ magazineSize: 20
 health: 8
 recoilHipVertical: 89.9 - 157.325
 recoilAimVertical: 35.96 - 62.93
+movementSpeed: 0.5
+
+[ Barrel: Chauchat, Magazine: BAR, Grip: The Chief, Stock: Pancake Hammer, Core: Auto-5 ]
+damage: 145.008 - 50.7164
+dropoffStuds: 80.2988 - 153.906
+pellets: 8
+fireRate: 136.136
+adsSpread: 1.76282
+hipfireSpread: 5.87606
+reloadTime: 4
+magazineSize: 20
+health: 8
+recoilHipVertical: 104.625 - 183.094
+recoilAimVertical: 41.85 - 73.2375
 movementSpeed: 0.5
 
 [ Barrel: Chauchat, Magazine: BAR, Grip: Quad-Jolly, Stock: MG42, Core: Auto-5 ]
@@ -70,20 +70,6 @@ recoilHipVertical: 103.85 - 181.738
 recoilAimVertical: 41.54 - 72.695
 movementSpeed: 1.075
 
-[ Barrel: Malyuk, Magazine: BAR, Grip: Controller, Stock: Type 2a Nambu, Core: Auto-5 ]
-damage: 142.519 - 50.5942
-dropoffStuds: 81.225 - 155.681
-pellets: 8
-fireRate: 134.034
-adsSpread: 1.78175
-hipfireSpread: 5.93916
-reloadTime: 4.48
-magazineSize: 20
-health: 1.5
-recoilHipVertical: 76.3439 - 133.602
-recoilAimVertical: 30.5376 - 53.4408
-movementSpeed: 1.725
-
 [ Barrel: Malyuk, Magazine: BAR, Grip: Controller, Stock: MG42, Core: Auto-5 ]
 damage: 142.519 - 50.5942
 dropoffStuds: 81.225 - 155.681
@@ -98,6 +84,20 @@ recoilHipVertical: 89.7636 - 157.086
 recoilAimVertical: 35.9054 - 62.8345
 movementSpeed: 0.125
 
+[ Barrel: Malyuk, Magazine: BAR, Grip: Controller, Stock: Type 2a Nambu, Core: Auto-5 ]
+damage: 142.519 - 50.5942
+dropoffStuds: 81.225 - 155.681
+pellets: 8
+fireRate: 134.034
+adsSpread: 1.78175
+hipfireSpread: 5.93916
+reloadTime: 4.48
+magazineSize: 20
+health: 1.5
+recoilHipVertical: 76.3439 - 133.602
+recoilAimVertical: 30.5376 - 53.4408
+movementSpeed: 1.725
+
 [ Barrel: M870 Wingmaster, Magazine: BAR, Grip: Snake Sniper, Stock: Type 11, Core: Auto-5 ]
 damage: 146.048 - 49.2729
 dropoffStuds: 80.0494 - 153.428
@@ -110,20 +110,6 @@ magazineSize: 20
 recoilHipVertical: 75.64 - 132.37
 recoilAimVertical: 30.256 - 52.948
 movementSpeed: 0.25
-
-[ Barrel: M870 Wingmaster, Magazine: BAR, Grip: Snake Sniper, Stock: NP9, Core: Auto-5 ]
-damage: 146.048 - 49.2729
-dropoffStuds: 80.0494 - 153.428
-pellets: 6
-fireRate: 133.98
-adsSpread: 1.76249
-hipfireSpread: 5.87498
-reloadTime: 4.2
-magazineSize: 20
-health: 8
-recoilHipVertical: 98.332 - 172.081
-recoilAimVertical: 39.3328 - 68.8324
-movementSpeed: 0.99
 
 [ Barrel: M870 Wingmaster, Magazine: BAR, Grip: Snake Sniper, Stock: Hunter, Core: Auto-5 ]
 damage: 146.048 - 49.2729
@@ -138,4 +124,18 @@ health: 8
 recoilHipVertical: 93.0372 - 162.815
 recoilAimVertical: 37.2149 - 65.126
 movementSpeed: 1.6
+
+[ Barrel: M870 Wingmaster, Magazine: BAR, Grip: Flash Freezer, Stock: MG42, Core: Auto-5 ]
+damage: 146.048 - 49.8841
+dropoffStuds: 80.5068 - 154.305
+pellets: 6
+fireRate: 133.98
+adsSpread: 1.7775
+hipfireSpread: 5.925
+reloadTime: 4.851
+magazineSize: 20
+health: 8
+recoilHipVertical: 74.4 - 130.2
+recoilAimVertical: 29.76 - 52.08
+movementSpeed: 2.125
 

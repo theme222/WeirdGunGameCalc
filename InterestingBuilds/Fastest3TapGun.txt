@@ -1,19 +1,5 @@
 ./wggcalc -o InterestingBuilds/Fastest3TapGun.txt -i SMG AR LMG --magazineMin 30 --speedMin 0 --damage 33.4 99.99 --spreadAimMax 0.65 --recoilAimMax 40 --pelletMax 1 --rangeMin 100 --ffm Auto 
 Current top 10 guns are: 
-[ Barrel: M870 MCS, Magazine: Graphics Card, Grip: G43, Stock: Speed Coil, Core: M2-Browning ]
-damage: 50.2832 - 18.0472
-dropoffStuds: 114.154 - 182.646
-fireRate: 309.225
-adsSpread: 0.39165
-hipfireSpread: 6.5275
-reloadTime: 4.95
-magazineSize: 30
-health: 5
-recoilHipVertical: 39.5241 - 47.4289
-recoilAimVertical: 31.6193 - 37.9431
-movementSpeed: 7
-TTK: 0.194033 Seconds
-
 [ Barrel: Type 99, Magazine: Graphics Card, Grip: G43, Stock: Speed Coil, Core: M2-Browning ]
 damage: 50.0556 - 19.782
 dropoffStuds: 121.44 - 194.304
@@ -42,19 +28,19 @@ recoilAimVertical: 28.4574 - 34.1488
 movementSpeed: 1
 TTK: 0.194033 Seconds
 
-[ Barrel: M60, Magazine: Graphics Card, Grip: Musket, Stock: Speed Coil, Core: M2-Browning ]
-damage: 52.3276 - 20.6799
-dropoffStuds: 121.44 - 194.304
-fireRate: 304.587
-adsSpread: 0.588
-hipfireSpread: 9.8
+[ Barrel: M870 MCS, Magazine: Graphics Card, Grip: G43, Stock: Speed Coil, Core: M2-Browning ]
+damage: 50.2832 - 18.0472
+dropoffStuds: 114.154 - 182.646
+fireRate: 309.225
+adsSpread: 0.39165
+hipfireSpread: 6.5275
 reloadTime: 4.95
-magazineSize: 38
+magazineSize: 30
 health: 5
-recoilHipVertical: 41.58 - 49.896
-recoilAimVertical: 33.264 - 39.9168
-movementSpeed: 1
-TTK: 0.196988 Seconds
+recoilHipVertical: 39.5241 - 47.4289
+recoilAimVertical: 31.6193 - 37.9431
+movementSpeed: 7
+TTK: 0.194033 Seconds
 
 [ Barrel: Discharger, Magazine: Graphics Card, Grip: Musket, Stock: Speed Coil, Core: M2-Browning ]
 damage: 51.0312 - 18.0071
@@ -69,6 +55,34 @@ recoilHipVertical: 40.656 - 48.7872
 recoilAimVertical: 32.5248 - 39.0298
 movementSpeed: 7
 TTK: 0.196988 Seconds
+
+[ Barrel: M60, Magazine: Graphics Card, Grip: Musket, Stock: Speed Coil, Core: M2-Browning ]
+damage: 52.3276 - 20.6799
+dropoffStuds: 121.44 - 194.304
+fireRate: 304.587
+adsSpread: 0.588
+hipfireSpread: 9.8
+reloadTime: 4.95
+magazineSize: 38
+health: 5
+recoilHipVertical: 41.58 - 49.896
+recoilAimVertical: 33.264 - 39.9168
+movementSpeed: 1
+TTK: 0.196988 Seconds
+
+[ Barrel: SnowLobber, Magazine: Graphics Card, Grip: FG-42, Stock: Speed Coil, Core: M2-Browning ]
+damage: 50.3284 - 18.0635
+dropoffStuds: 114.154 - 182.646
+fireRate: 300.554
+adsSpread: 0.42
+hipfireSpread: 7
+reloadTime: 4.635
+magazineSize: 38
+health: 5
+recoilHipVertical: 40.7022 - 48.8426
+recoilAimVertical: 32.5618 - 39.0741
+movementSpeed: 7
+TTK: 0.199631 Seconds
 
 [ Barrel: ECHO11, Magazine: Graphics Card, Grip: G43, Stock: Speed Coil, Core: M2-Browning ]
 damage: 50.2377 - 20.2489
@@ -98,20 +112,6 @@ recoilAimVertical: 32.5248 - 39.0298
 movementSpeed: 4
 TTK: 0.201071 Seconds
 
-[ Barrel: ZIPO-2222, Magazine: Graphics Card, Grip: Circuit Judge, Stock: Speed Coil, Core: M2-Browning ]
-damage: 50.2788 - 18.0457
-dropoffStuds: 114.154 - 182.646
-fireRate: 296.856
-adsSpread: 0.55545
-hipfireSpread: 9.2575
-reloadTime: 4.5
-magazineSize: 38
-health: 5
-recoilHipVertical: 41.3952 - 49.6742
-recoilAimVertical: 33.1162 - 39.7394
-movementSpeed: 7
-TTK: 0.202118 Seconds
-
 [ Barrel: Discharger, Magazine: Graphics Card, Grip: Circuit Judge, Stock: Speed Coil, Core: M2-Browning ]
 damage: 50.795 - 17.9237
 dropoffStuds: 112.939 - 180.703
@@ -126,17 +126,17 @@ recoilAimVertical: 32.5248 - 39.0298
 movementSpeed: 7
 TTK: 0.202118 Seconds
 
-[ Barrel: M60, Magazine: Graphics Card, Grip: Circuit Judge, Stock: Speed Coil, Core: M2-Browning ]
-damage: 52.0854 - 20.5841
-dropoffStuds: 121.44 - 194.304
+[ Barrel: ZIPO-2222, Magazine: Graphics Card, Grip: Circuit Judge, Stock: Speed Coil, Core: M2-Browning ]
+damage: 50.2788 - 18.0457
+dropoffStuds: 114.154 - 182.646
 fireRate: 296.856
-adsSpread: 0.483
-hipfireSpread: 8.05
+adsSpread: 0.55545
+hipfireSpread: 9.2575
 reloadTime: 4.5
 magazineSize: 38
 health: 5
-recoilHipVertical: 41.58 - 49.896
-recoilAimVertical: 33.264 - 39.9168
-movementSpeed: 1
+recoilHipVertical: 41.3952 - 49.6742
+recoilAimVertical: 33.1162 - 39.7394
+movementSpeed: 7
 TTK: 0.202118 Seconds
 

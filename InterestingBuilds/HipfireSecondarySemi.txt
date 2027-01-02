@@ -14,20 +14,6 @@ recoilAimVertical: 1.2 - 2.8
 movementSpeed: 11
 TTK: 0.287799 Seconds
 
-[ Barrel: Lex, Magazine: P08 Artillery, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
-damage: 33.66 - 19.416
-dropoffStuds: 40.2192 - 91.9296
-fireRate: 407.835
-adsSpread: 0.22
-hipfireSpread: 0.616
-reloadTime: 3.075
-magazineSize: 27
-health: -4
-recoilHipVertical: 8.1984 - 19.1296
-recoilAimVertical: 1.63968 - 3.82592
-movementSpeed: 7.5
-TTK: 0.294237 Seconds
-
 [ Barrel: Lex, Magazine: P08 Artillery, Grip: MP18, Stock: None, Core: Type 14 ]
 damage: 33.66 - 19.6221
 dropoffStuds: 40.7459 - 93.1334
@@ -42,73 +28,45 @@ recoilAimVertical: 1.65312 - 3.85728
 movementSpeed: 7
 TTK: 0.294237 Seconds
 
-[ Barrel: Deagle, Magazine: Scar H, Grip: M-16-CQB, Stock: None, Core: Type 14 ]
-damage: 35.1543 - 19.9539
-dropoffStuds: 40.0167 - 91.4667
-fireRate: 405
+[ Barrel: Lex, Magazine: P08 Artillery, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
+damage: 33.66 - 19.416
+dropoffStuds: 40.2192 - 91.9296
+fireRate: 407.835
+adsSpread: 0.22
+hipfireSpread: 0.616
+reloadTime: 3.075
+magazineSize: 27
+health: -4
+recoilHipVertical: 8.1984 - 19.1296
+recoilAimVertical: 1.63968 - 3.82592
+movementSpeed: 7.5
+TTK: 0.294237 Seconds
+
+[ Barrel: Lex, Magazine: P08 Artillery, Grip: Flash Freezer, Stock: None, Core: Type 14 ]
+damage: 33.66 - 19.446
+dropoffStuds: 40.2958 - 92.1047
+fireRate: 407.835
 adsSpread: 0.25
 hipfireSpread: 0.7
-reloadTime: 4.995
-magazineSize: 20
+reloadTime: 3.22875
+magazineSize: 27
 health: -4
-recoilHipVertical: 9.58481 - 22.3646
-recoilAimVertical: 1.91696 - 4.47291
-movementSpeed: 7
-TTK: 0.296296 Seconds
+recoilHipVertical: 8.064 - 18.816
+recoilAimVertical: 1.6128 - 3.7632
+movementSpeed: 9
+TTK: 0.294237 Seconds
 
-[ Barrel: Deagle, Magazine: Fedorov, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
-damage: 34.1432 - 19.5422
-dropoffStuds: 40.4559 - 92.4706
-fireRate: 405
-adsSpread: 0.22
-hipfireSpread: 0.616
-reloadTime: 4
-magazineSize: 25
-health: -4
-recoilHipVertical: 13.9556 - 32.563
-recoilAimVertical: 2.79112 - 6.5126
-movementSpeed: 5.5
-TTK: 0.296296 Seconds
-
-[ Barrel: Deagle, Magazine: Scar H, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
-damage: 35.1543 - 20.3285
-dropoffStuds: 40.9527 - 93.6062
-fireRate: 405
-adsSpread: 0.22
-hipfireSpread: 0.616
-reloadTime: 4.5
-magazineSize: 20
-health: -4
-recoilHipVertical: 14.1825 - 33.0925
-recoilAimVertical: 2.8365 - 6.6185
-movementSpeed: 5.5
-TTK: 0.296296 Seconds
-
-[ Barrel: Deagle, Magazine: Scar H, Grip: X-Blaster, Stock: None, Core: Type 14 ]
-damage: 35.1543 - 19.9539
-dropoffStuds: 40.0167 - 91.4667
-fireRate: 405
-adsSpread: 0.295
-hipfireSpread: 0.826
-reloadTime: 4.5
-magazineSize: 20
-health: -2.05
-recoilHipVertical: 11.625 - 27.125
-recoilAimVertical: 2.325 - 5.425
-movementSpeed: 9.275
-TTK: 0.296296 Seconds
-
-[ Barrel: Deagle, Magazine: Fedorov, Grip: MP18, Stock: None, Core: Type 14 ]
-damage: 34.1432 - 19.7535
-dropoffStuds: 40.9856 - 93.6815
+[ Barrel: Deagle, Magazine: Scar H, Grip: MP18, Stock: None, Core: Type 14 ]
+damage: 35.1543 - 20.5431
+dropoffStuds: 41.489 - 94.832
 fireRate: 405
 adsSpread: 0.2275
 hipfireSpread: 0.637
-reloadTime: 4
-magazineSize: 25
+reloadTime: 4.5
+magazineSize: 20
 health: -4
-recoilHipVertical: 14.07 - 32.8299
-recoilAimVertical: 2.81399 - 6.56599
+recoilHipVertical: 14.2987 - 33.3638
+recoilAimVertical: 2.85975 - 6.67275
 movementSpeed: 5
 TTK: 0.296296 Seconds
 
@@ -126,17 +84,59 @@ recoilAimVertical: 2.2878 - 5.3382
 movementSpeed: 9.3
 TTK: 0.296296 Seconds
 
-[ Barrel: Deagle, Magazine: Scar H, Grip: MP18, Stock: None, Core: Type 14 ]
-damage: 35.1543 - 20.5431
-dropoffStuds: 41.489 - 94.832
+[ Barrel: Deagle, Magazine: Scar H, Grip: Flash Freezer, Stock: None, Core: Type 14 ]
+damage: 35.1543 - 20.3597
+dropoffStuds: 41.0307 - 93.7845
+fireRate: 405
+adsSpread: 0.25
+hipfireSpread: 0.7
+reloadTime: 4.725
+magazineSize: 20
+health: -4
+recoilHipVertical: 13.95 - 32.55
+recoilAimVertical: 2.79 - 6.51
+movementSpeed: 7
+TTK: 0.296296 Seconds
+
+[ Barrel: Deagle, Magazine: Fedorov, Grip: Flash Freezer, Stock: None, Core: Type 14 ]
+damage: 34.1432 - 19.5729
+dropoffStuds: 40.5329 - 92.6467
+fireRate: 405
+adsSpread: 0.25
+hipfireSpread: 0.7
+reloadTime: 4.2
+magazineSize: 25
+health: -4
+recoilHipVertical: 13.7268 - 32.0292
+recoilAimVertical: 2.74536 - 6.40584
+movementSpeed: 7
+TTK: 0.296296 Seconds
+
+[ Barrel: Deagle, Magazine: Fedorov, Grip: MP18, Stock: None, Core: Type 14 ]
+damage: 34.1432 - 19.7535
+dropoffStuds: 40.9856 - 93.6815
 fireRate: 405
 adsSpread: 0.2275
 hipfireSpread: 0.637
+reloadTime: 4
+magazineSize: 25
+health: -4
+recoilHipVertical: 14.07 - 32.8299
+recoilAimVertical: 2.81399 - 6.56599
+movementSpeed: 5
+TTK: 0.296296 Seconds
+
+[ Barrel: Deagle, Magazine: Scar H, Grip: Snake Sniper, Stock: None, Core: Type 14 ]
+damage: 35.1543 - 20.3285
+dropoffStuds: 40.9527 - 93.6062
+fireRate: 405
+adsSpread: 0.22
+hipfireSpread: 0.616
 reloadTime: 4.5
 magazineSize: 20
 health: -4
-recoilHipVertical: 14.2987 - 33.3638
-recoilAimVertical: 2.85975 - 6.67275
-movementSpeed: 5
+recoilHipVertical: 14.1825 - 33.0925
+recoilAimVertical: 2.8365 - 6.6185
+movementSpeed: 5.5
 TTK: 0.296296 Seconds
 

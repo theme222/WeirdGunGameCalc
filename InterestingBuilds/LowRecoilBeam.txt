@@ -1,18 +1,60 @@
 ./wggcalc -o InterestingBuilds/LowRecoilBeam.txt -i SMG AR LMG Weird --recoilAimMax 7 --magazineMin 45 --spreadAimMax 0.4 --rangeMin 150 --speedMin 0 --ffm Auto 
 Current top 10 guns are: 
-[ Barrel: M870 MCS, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
-damage: 16.8242 - 11.8745
-dropoffStuds: 165.816 - 354.662
-fireRate: 1030.4
-adsSpread: 0.378304
-hipfireSpread: 3.78305
-reloadTime: 7.7
+[ Barrel: Sleigher Gatling, Magazine: Discharger, Grip: Double Barrel, Stock: MG42, Core: Burton ]
+damage: 16.6914 - 11.6499
+dropoffStuds: 160.2 - 342.65
+fireRate: 1051.52
+adsSpread: 0.378
+hipfireSpread: 3.78
+reloadTime: 4.95
+magazineSize: 50
+health: -7.5
+recoilHipVertical: 18 - 19.8
+recoilAimVertical: 6.3 - 6.84
+movementSpeed: 4
+TTK: 0.285301 Seconds
+
+[ Barrel: Sleigher Gatling, Magazine: Frankenstein, Grip: Lightning Shot, Stock: Spas-12, Core: Burton ]
+damage: 14.7 - 10.9464
+dropoffStuds: 190.512 - 407.484
+fireRate: 1258.53
+adsSpread: 0.384653
+hipfireSpread: 3.84653
+reloadTime: 7
 magazineSize: 90
-health: -12.75
-recoilHipVertical: 14.637 - 16.1007
-recoilAimVertical: 5.12295 - 5.56206
-movementSpeed: 6.45
-TTK: 0.291149 Seconds
+health: -5.25
+recoilHipVertical: 16.422 - 18.0642
+recoilAimVertical: 5.7477 - 6.24036
+movementSpeed: 1.5
+TTK: 0.286048 Seconds
+
+[ Barrel: Sleigher Gatling, Magazine: Frankenstein, Grip: M110, Stock: Spas-12, Core: Burton ]
+damage: 14.7 - 10.62
+dropoffStuds: 176.4 - 377.3
+fireRate: 1252.14
+adsSpread: 0.398009
+hipfireSpread: 3.98009
+reloadTime: 7
+magazineSize: 90
+health: -5.25
+recoilHipVertical: 13.685 - 15.0535
+recoilAimVertical: 4.78975 - 5.2003
+movementSpeed: 5.5
+TTK: 0.287507 Seconds
+
+[ Barrel: Sleigher Gatling, Magazine: MG15, Grip: M110, Stock: Spas-12, Core: Burton ]
+damage: 14.7 - 10.3752
+dropoffStuds: 165.816 - 354.662
+fireRate: 1241.25
+adsSpread: 0.398009
+hipfireSpread: 3.98009
+reloadTime: 7
+magazineSize: 53
+health: -7.5
+recoilHipVertical: 16.905 - 18.5955
+recoilAimVertical: 5.91675 - 6.4239
+movementSpeed: 5.5
+TTK: 0.290029 Seconds
 
 [ Barrel: Type 99, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
 damage: 16.7481 - 12.0996
@@ -25,7 +67,35 @@ magazineSize: 90
 health: -12.75
 recoilHipVertical: 14.637 - 16.1007
 recoilAimVertical: 5.12295 - 5.56206
-movementSpeed: 4.45
+movementSpeed: 10.45
+TTK: 0.291149 Seconds
+
+[ Barrel: M60, Magazine: Frankenstein, Grip: The Chief, Stock: Spas-12, Core: Burton ]
+damage: 16.6841 - 12.0534
+dropoffStuds: 176.4 - 377.3
+fireRate: 1030.4
+adsSpread: 0.387562
+hipfireSpread: 3.87562
+reloadTime: 7
+magazineSize: 90
+health: -5.25
+recoilHipVertical: 14.4585 - 15.9044
+recoilAimVertical: 5.06047 - 5.49423
+movementSpeed: 4.5
+TTK: 0.291149 Seconds
+
+[ Barrel: M870 MCS, Magazine: Frankenstein, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
+damage: 16.8242 - 11.8745
+dropoffStuds: 165.816 - 354.662
+fireRate: 1030.4
+adsSpread: 0.378304
+hipfireSpread: 3.78305
+reloadTime: 7.7
+magazineSize: 90
+health: -12.75
+recoilHipVertical: 14.637 - 16.1007
+recoilAimVertical: 5.12295 - 5.56206
+movementSpeed: 12.45
 TTK: 0.291149 Seconds
 
 [ Barrel: MG15, Magazine: Frankenstein, Grip: AWM, Stock: Spas-12, Core: Burton ]
@@ -39,105 +109,34 @@ magazineSize: 90
 health: -5.25
 recoilHipVertical: 17.0932 - 18.8025
 recoilAimVertical: 5.98261 - 6.4954
-movementSpeed: 0.5
+movementSpeed: 6.5
 TTK: 0.292367 Seconds
 
-[ Barrel: M870 MCS, Magazine: MG15, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
-damage: 16.8242 - 11.5775
-dropoffStuds: 155.867 - 333.382
-fireRate: 1021.44
-adsSpread: 0.378304
-hipfireSpread: 3.78305
-reloadTime: 7.7
-magazineSize: 53
-health: -15
-recoilHipVertical: 18.081 - 19.8891
-recoilAimVertical: 6.32835 - 6.87078
-movementSpeed: 6.45
-TTK: 0.293703 Seconds
-
-[ Barrel: Type 99, Magazine: MG15, Grip: Type 2a Nambu, Stock: Spas-12, Core: Burton ]
-damage: 16.7481 - 11.8207
-dropoffStuds: 165.816 - 354.662
-fireRate: 1021.44
-adsSpread: 0.344835
-hipfireSpread: 3.44835
-reloadTime: 7.35
-magazineSize: 53
-health: -15
-recoilHipVertical: 18.081 - 19.8891
-recoilAimVertical: 6.32835 - 6.87078
-movementSpeed: 4.45
-TTK: 0.293703 Seconds
-
-[ Barrel: MG42, Magazine: Frankenstein, Grip: Lightning Shot, Stock: Type 2a Nambu, Core: Burton ]
-damage: 14.7 - 10.2104
-dropoffStuds: 151.632 - 324.324
-fireRate: 1223.37
-adsSpread: 0.39758
-hipfireSpread: 3.9758
-reloadTime: 7
+[ Barrel: Sleigher Gatling, Magazine: Frankenstein, Grip: M1897 Trench Shotgun, Stock: MG42, Core: Burton ]
+damage: 14.7 - 10.7
+dropoffStuds: 180 - 385
+fireRate: 1226.36
+adsSpread: 0.3969
+hipfireSpread: 3.969
+reloadTime: 8.085
 magazineSize: 128
-health: -11.75
-recoilHipVertical: 18.157 - 19.9727
-recoilAimVertical: 6.35494 - 6.89965
-movementSpeed: 0.725
-TTK: 0.294269 Seconds
-
-[ Barrel: Shower, Magazine: Mega Soaker, Grip: M1887, Stock: Type 2a Nambu, Core: QBZ-95 ]
-damage: 16.8322 - 13.8966
-dropoffStuds: 182 - 341.25
-pellets: 2
-fireRate: 1009.22
-adsSpread: 0.395821
-hipfireSpread: 13.8537
-reloadTime: 6.2775
-magazineSize: 60
-health: -3
-recoilHipVertical: 9.7314 - 11.8167
-recoilAimVertical: 5.35227 - 6.49919
-movementSpeed: 2.375
-TTK: 0.297258 Seconds
-
-[ Barrel: MG15, Magazine: Frankenstein, Grip: M110, Stock: Spas-12, Core: Burton ]
-damage: 14.4795 - 10.0186
-dropoffStuds: 156.996 - 335.797
-fireRate: 1206.7
-adsSpread: 0.355365
-hipfireSpread: 3.55365
-reloadTime: 6.58
-magazineSize: 90
 health: -5.25
-recoilHipVertical: 18.201 - 20.0212
-recoilAimVertical: 6.37037 - 6.9164
-movementSpeed: 0.5
-TTK: 0.298334 Seconds
+recoilHipVertical: 17.85 - 19.635
+recoilAimVertical: 6.2475 - 6.783
+movementSpeed: 6
+TTK: 0.293552 Seconds
 
-[ Barrel: MG42, Magazine: P90, Grip: Snake Sniper, Stock: M40, Core: Burton ]
-damage: 14.3325 - 10.0974
-dropoffStuds: 156.56 - 334.865
-fireRate: 1202.85
-adsSpread: 0.397021
-hipfireSpread: 3.97021
-reloadTime: 3.6
-magazineSize: 50
-health: -7.5
-recoilHipVertical: 17.0717 - 18.7789
-recoilAimVertical: 5.9751 - 6.48725
-movementSpeed: 1.6
-TTK: 0.299289 Seconds
-
-[ Barrel: MG42, Magazine: P90, Grip: M60, Stock: FAL, Core: Burton ]
-damage: 14.3325 - 9.92478
-dropoffStuds: 151.124 - 323.237
-fireRate: 1202.85
-adsSpread: 0.383102
-hipfireSpread: 3.83102
-reloadTime: 3.78
-magazineSize: 50
-health: -7.5
-recoilHipVertical: 16.807 - 18.4878
-recoilAimVertical: 5.88247 - 6.38668
-movementSpeed: 0.77
-TTK: 0.299289 Seconds
+[ Barrel: Sleigher Gatling, Magazine: Mega Soaker, Grip: Type 2a Nambu, Stock: Sleigher Gatling, Core: Burton ]
+damage: 14.4642 - 10.1742
+dropoffStuds: 163.8 - 350.35
+fireRate: 1226.11
+adsSpread: 0.377214
+hipfireSpread: 3.77214
+reloadTime: 5.67
+magazineSize: 60
+health: -15
+recoilHipVertical: 9.09216 - 10.0014
+recoilAimVertical: 3.18226 - 3.45502
+movementSpeed: 2.45
+TTK: 0.293611 Seconds
 

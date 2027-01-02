@@ -1,18 +1,5 @@
 ./wggcalc -o InterestingBuilds/FastestTTKMediumRange.txt -i SMG AR LMG Weird --magazineMin 30 --speedMin 0 --TTKMin 0.001 --spreadAimMax 0.6 --recoilAimMax 30 --rangeMin 200 --pelletMax 1 --ffm Auto 
 Current top 10 guns are: 
-[ Barrel: M40, Magazine: FC200SH, Grip: FC200SH, Stock: Charge Rifle, Core: Frankenstein ]
-damage: 12.5568 - 10.3013
-dropoffStuds: 202.705 - 311.854
-fireRate: 1694.88
-adsSpread: 0.273996
-hipfireSpread: 7.30656
-reloadTime: 3.2
-magazineSize: 30
-recoilHipVertical: 33.7673 - 46.899
-recoilAimVertical: 20.2604 - 28.1394
-movementSpeed: 0.5
-TTK: 0.247805 Seconds
-
 [ Barrel: M40, Magazine: FC200SH, Grip: FC200SH, Stock: M-16, Core: Frankenstein ]
 damage: 12.5568 - 10.3013
 dropoffStuds: 202.705 - 311.854
@@ -26,17 +13,30 @@ recoilAimVertical: 21.5266 - 29.8981
 movementSpeed: 0.5
 TTK: 0.247805 Seconds
 
-[ Barrel: Gyrojet Carbine, Magazine: FC200SH, Grip: FC200SH, Stock: Scar L, Core: Frankenstein ]
-damage: 13.08 - 10.7364
-dropoffStuds: 200.715 - 308.792
-fireRate: 1615.68
-adsSpread: 0.547992
-hipfireSpread: 14.6131
-reloadTime: 2.72
+[ Barrel: M40, Magazine: FC200SH, Grip: FC200SH, Stock: Charge Rifle, Core: Frankenstein ]
+damage: 12.5568 - 10.3013
+dropoffStuds: 202.705 - 311.854
+fireRate: 1694.88
+adsSpread: 0.273996
+hipfireSpread: 7.30656
+reloadTime: 3.2
 magazineSize: 30
-recoilHipVertical: 34.992 - 48.6
-recoilAimVertical: 20.9952 - 29.16
+recoilHipVertical: 33.7673 - 46.899
+recoilAimVertical: 20.2604 - 28.1394
 movementSpeed: 0.5
+TTK: 0.247805 Seconds
+
+[ Barrel: Gyrojet Carbine, Magazine: FC200SH, Grip: FC200SH, Stock: MP18, Core: Frankenstein ]
+damage: 13.08 - 10.7716
+dropoffStuds: 203.726 - 313.424
+fireRate: 1615.68
+adsSpread: 0.45666
+hipfireSpread: 12.1776
+reloadTime: 3.648
+magazineSize: 30
+recoilHipVertical: 35.2107 - 48.9038
+recoilAimVertical: 21.1264 - 29.3423
+movementSpeed: 3.125
 TTK: 0.259952 Seconds
 
 [ Barrel: Gyrojet Carbine, Magazine: FC200SH, Grip: FC200SH, Stock: Charge Rifle, Core: Frankenstein ]
@@ -46,6 +46,19 @@ fireRate: 1615.68
 adsSpread: 0.410994
 hipfireSpread: 10.9598
 reloadTime: 3.2
+magazineSize: 30
+recoilHipVertical: 34.992 - 48.6
+recoilAimVertical: 20.9952 - 29.16
+movementSpeed: 0.5
+TTK: 0.259952 Seconds
+
+[ Barrel: Gyrojet Carbine, Magazine: FC200SH, Grip: FC200SH, Stock: Scar L, Core: Frankenstein ]
+damage: 13.08 - 10.7364
+dropoffStuds: 200.715 - 308.792
+fireRate: 1615.68
+adsSpread: 0.547992
+hipfireSpread: 14.6131
+reloadTime: 2.72
 magazineSize: 30
 recoilHipVertical: 34.992 - 48.6
 recoilAimVertical: 20.9952 - 29.16
@@ -65,18 +78,32 @@ recoilAimVertical: 19.683 - 27.3375
 movementSpeed: 0.5
 TTK: 0.259952 Seconds
 
-[ Barrel: Gyrojet Carbine, Magazine: FC200SH, Grip: FC200SH, Stock: MP18, Core: Frankenstein ]
-damage: 13.08 - 10.7716
-dropoffStuds: 203.726 - 313.424
+[ Barrel: Gyrojet Carbine, Magazine: FC200SH, Grip: FC200SH, Stock: RDB rifle, Core: Frankenstein ]
+damage: 13.08 - 10.7364
+dropoffStuds: 200.715 - 308.792
 fireRate: 1615.68
 adsSpread: 0.45666
 hipfireSpread: 12.1776
-reloadTime: 3.648
+reloadTime: 3.488
 magazineSize: 30
-recoilHipVertical: 35.2107 - 48.9038
-recoilAimVertical: 21.1264 - 29.3423
-movementSpeed: 3.125
+recoilHipVertical: 35.8668 - 49.815
+recoilAimVertical: 21.5201 - 29.889
+movementSpeed: 0.5
 TTK: 0.259952 Seconds
+
+[ Barrel: Charge Rifle, Magazine: Frankenstein, Grip: Auto-5, Stock: Spas-12, Core: Hell-Trooper-23 ]
+damage: 20.5189 - 16.5046
+dropoffStuds: 204.82 - 312.62
+fireRate: 883.907
+adsSpread: 0.54696
+hipfireSpread: 4.558
+reloadTime: 7
+magazineSize: 90
+health: 3
+recoilHipVertical: 8.90893 - 63.6352
+recoilAimVertical: 2.67268 - 19.0906
+movementSpeed: 2.8
+TTK: 0.271522 Seconds
 
 [ Barrel: ECHO11, Magazine: P90, Grip: FG-42, Stock: Spas-12, Core: Bicycle ]
 damage: 33.3645 - 17.5764
@@ -88,46 +115,20 @@ reloadTime: 3.708
 magazineSize: 35
 recoilHipVertical: 35.4182 - 48.7001
 recoilAimVertical: 21.2509 - 29.22
-movementSpeed: 4
+movementSpeed: 11
 TTK: 0.272728 Seconds
 
-[ Barrel: ECHO11, Magazine: P90, Grip: AUTO-12, Stock: Spas-12, Core: Bicycle ]
-damage: 33.3645 - 17.1028
-dropoffStuds: 203.619 - 279.975
-fireRate: 431.537
-adsSpread: 0.56604
-hipfireSpread: 9.9057
-reloadTime: 3.888
-magazineSize: 35
-recoilHipVertical: 32.1235 - 44.1698
-recoilAimVertical: 19.2741 - 26.5019
-movementSpeed: 4
-TTK: 0.278076 Seconds
-
-[ Barrel: Charge Rifle, Magazine: Frankenstein, Grip: OwenGun, Stock: Spas-12, Core: Hell-Trooper-23 ]
-damage: 21.045 - 16.9895
-dropoffStuds: 207.892 - 317.309
-fireRate: 854.016
-adsSpread: 0.5883
-hipfireSpread: 4.9025
-reloadTime: 7.49
-magazineSize: 90
-health: 3
-recoilHipVertical: 9.5795 - 68.425
-recoilAimVertical: 2.87385 - 20.5275
-TTK: 0.281025 Seconds
-
-[ Barrel: Charge Rifle, Magazine: Frankenstein, Grip: NP9, Stock: Spas-12, Core: Hell-Trooper-23 ]
-damage: 21.045 - 16.9278
-dropoffStuds: 204.82 - 312.62
-fireRate: 854.016
-adsSpread: 0.57876
-hipfireSpread: 4.823
+[ Barrel: L8, Magazine: Frankenstein, Grip: Controller, Stock: Spas-12, Core: Hell-Trooper-23 ]
+damage: 20.313 - 16.2286
+dropoffStuds: 200.165 - 305.515
+fireRate: 879.636
+adsSpread: 0.55968
+hipfireSpread: 4.664
 reloadTime: 7
-magazineSize: 90
+magazineSize: 71
 health: 3
-recoilHipVertical: 11.3038 - 80.7415
-recoilAimVertical: 3.39114 - 24.2225
-movementSpeed: 0.375
-TTK: 0.281025 Seconds
+recoilHipVertical: 12.1551 - 86.8224
+recoilAimVertical: 3.64654 - 26.0467
+movementSpeed: 0.8
+TTK: 0.27284 Seconds
 

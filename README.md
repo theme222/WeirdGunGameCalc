@@ -153,45 +153,82 @@ No idea how to use cmake lol
 
 ## Algorithm Analysis
 
-Historically there have been a total of **3 methods** inside of the calculator: **Bruteforce**, **Prune**, and **DynamicPrune**.
+Historically there have been a total of **3 methods** inside of the calculator: **DynamicPrune**, **Prune**, and **Bruteforce**. Currently, only **DynamicPrune** is actively supported — the other two are legacy methods kept below for context.
 
 **TL;DR**
 
-* **DynamicPrune is the recommended default.** it is fast if there are a small subset of guns that are much better than the rest. (Also works well with good filters) 
-* **Prune** is extremely fast when your filters are restrictive but has shown to eat up a huge amount of memory. 
-* **Bruteforce** is the simplest and sadly the *slowest*
+* **DynamicPrune (Current / Default)** is fast when there is a small subset of guns that are much better than the rest (and also works well with good filters), while keeping memory usage low.
+* **Prune (Legacy)** was extremely fast when filters were restrictive, but could eat up a huge amount of memory.
+* **Bruteforce (Legacy)** was the simplest and sadly the *slowest*.
 
 The core difficulty of this problem is that a gun is built from **5 independent parts**
-(barrel, magazine, grip, stock, core). If there are `n` total parts, then each group
-contains roughly `n/5` parts and the total search space is:
+(barrel, magazine, grip, stock, core). If there are $n$ total parts, then each group
+contains roughly $n/5$ parts and the total search space is:
 
-```
-(n/5)^5   ≈   O(n^5)
-```
+$$
+\left(\frac{n}{5}\right)^5 \approx O(n^5)
+$$
 
 All three methods ultimately must respect this — the trick is **how much work they skip**
 and **how much memory they use to do it.**
 
 ---
 
-### Bruteforce
+### DynamicPrune
 
-`O(n^5) Time Complexity` `O(1) Memory Complexity`
+$O(n^5)$ Time Complexity | $O(n \cdot t)$ Memory Complexity *(where $t$ is the number of threads)*
 
-The way this method works is by iterating through all possible combinations of
-creating a gun. Each gun can have a unique barrel, magazine, grip, stock, and
-core. This is the simplest and first method I derived on solving this. It runs a
-total of (n/5)^5 times causing this method to have an O(n^5) time complexity
-although it doesn't save any extra data thus having a memory complexity of only
-O(1).
+DynamicPrune is based on two observations: **most possible gun combinations are
+obviously bad or invalid**, and **the number of top results we want is tiny compared
+to all the guns that fit our filters.**
 
-### Prune
+Instead of building full guns immediately, it builds them **incrementally** across
+5 “levels” in the same order the game computes stats:
 
-`O(n^5) Time Complexity` `O(n^4) Memory Complexity`
+1. Core
+2. Core + Magazine
+3. Core + Magazine + Barrel
+4. Core + Magazine + Barrel + Stock
+5. Core + Magazine + Barrel + Stock + Grip
 
-Prune is based on the observation that **most possible gun combinations are
-obviously bad or invalid.** So instead of building full guns immediately, it
-builds them **incrementally** across 5 “levels”:
+At each level, it asks:
+
+> “Is there *any* way for this partial gun to still pass the filters—and beat the
+best guns we've already found—after adding the remaining parts?”
+
+To answer that, it precomputes **best/worst-case stat bounds** from the
+remaining parts using a "HighLow" data structure. Example: if the best possible
+grip can only increase firerate by $\times 1.07$, and your current build would still
+fail the filter (or fail to beat your current top guns) even after that boost… then
+the branch is discarded immediately.
+
+To handle this dynamic threshold across multiple threads, DynamicPrune uses an
+atomic variable `currentBestThreshold_a`. Each thread maintains its own priority
+queue holding its top guns, where the top of the queue is the **worst** gun in that
+thread's top list (ready to be popped when a better one is found). Whenever a
+thread's queue is full, it tries to tighten `currentBestThreshold_a` with its queue's
+worst gun — updating it only if that value is **better** than the current threshold.
+In other words, `currentBestThreshold_a` tracks the **best (strictest)** cutoff
+across all threads' queues: once any single thread already has enough valid guns at
+least that good, no branch that can't beat this threshold can ever make the final top
+list, so it gets pruned immediately.
+
+DynamicPrune traverses these 5 levels using a **DFS-style** approach (nested loops)
+to conserve memory, since the search tree is incredibly wide but only 5 layers deep.
+It also precomputes the core penalty onto copies of the part lists at the start of
+each core iteration, giving a significant speedup while keeping memory at
+$O(n \cdot t)$ (where $t$ is the number of threads), since each thread only holds one
+penalized copy of the parts at a time.
+
+---
+
+### Prune (Legacy)
+
+$O(n^5)$ Time Complexity | $O(n^4)$ Memory Complexity
+
+Prune was the predecessor to DynamicPrune. It used the same HighLow bounding and
+5-level incremental filtering idea, but **without** the dynamic threshold and using a
+**BFS-style** traversal instead of DFS:
 
 1. Core
 2. Core + Magazine
@@ -199,64 +236,31 @@ builds them **incrementally** across 5 “levels”:
 4. Core + Magazine + Barrel + Grip
 5. Core + Magazine + Barrel + Grip + Stock
 
-At each level, it asks:
+Because it ran breadth-first, once it finished a level it saved every surviving
+partially completed gun to be evaluated by the next level. The space requirement was
+roughly $O(n^4 \cdot \text{sizeof}(\text{Gun}))$ because at the deepest
+“almost-complete” level, there could still be many valid candidates outstanding.
 
-> “Is there *any* way for this partial gun to still become valid after adding
-the remaining parts?”
+Also, Prune assumed that **stats are independent from each other** and evaluated Grip
+before Stock, which complicated pellet modifiers and damage falloff. To handle this:
 
-To answer that, it precomputes **best/worst-case stat bounds** from the
-remaining parts with a "HighLow" datastructure. Example: if the best possible
-stock can only increase firerate by ×1.07, and your current build would still
-fail the filter even after that boost… then the branch is discarded immediately.
+* pellet effects were bounded by adjusting damage, spread, and pellet ranges during initialization
+* falloff was modeled using a derived `falloffFactor`
+* during the last layer these values were recalculated to accurately apply pellet effects
 
-Once it finishes a level it saves the partially completed gun to then be
-evaluated by the next level. The space requirement is roughly: `O(n^4 *
-sizeof(Gun))` because at the deepest “almost-complete” level, there can still be
-many valid candidates outstanding.
-
-Also, Prune assumes that **stats are independent from eachother**, which complicates pellet modifiers and damage falloff. To handle this:
-
-* pellet effects are bounded by adjusting damage, spread and pellet ranges during initialization
-* falloff is modeled using a derived `falloffFactor`
-* during the last layer these values gets recalculated to accurately apply pellet effects
+*(DynamicPrune later switched the Stock and Grip order to match the in-game
+calculation order, allowing stats to be computed incrementally through each level
+with greater accuracy instead of recalculating at the end.)*
 
 ---
 
-### DynamicPrune  
+### Bruteforce (Legacy)
 
-`O(n^5) Time Complexity` `O(n^2) Memory Complexity`
+$O(n^5)$ Time Complexity | $O(1)$ Memory Complexity
 
-DynamicPrune is derived from Prune with the same logic: Highlow and level
-filtering, but adds a dynamically changing threshold that adapts to the search
-space. By taking advantage of the fact that the amount of results we want
-is infinitely smaller than the total guns that fit our filters. We can only
-continue to compute values that are better than the ones we have already found
-
-DynamicPrune also computes guns on 5 different levels. 
-
-1. Core
-2. Core + Magazine
-3. Core + Magazine + Barrel
-4. Core + Magazine + Barrel + Stock
-5. Core + Magazine + Barrel + Stock + Grip 
-
-*You might notice that I switched up the Stock and the Grip order. This is so I
-can compute the gun calculation in the same method as ingame allowing me to not
-require the use of adjusting damage spread and pellet range. And instead compute
-the stats incrementally through each level with greater accuracy*
-
-DynamicPrune uses a DFS style approach instead of Prune's BFS to conserve memory
-since the graph is incredibly wide but only 5 layers deep. Thus reducing the
-memory requirement from `O(n^4 * sizeof(Gun))`.
-
-It also precomputes core penalty onto the part itself during each core iteration
-thus giving us a significant speedup while increasing memory to `O(n^2)`
-(technically O(n * t) where t is the number of threads).
-
-DynamicPrune uses an atomic variable `currentBestThreshold_a` to keep track of "The worst
-stat across all our priority queues." Since all the guns must be stored in
-a priority queue and these are seperate across multiple threads, we need to keep
-track of the stat of the gun ready to be popped from the queue (when the top of
-the queue contains the worst gun). Using this we can simply check if the guns
-that are waiting to be computed could beat this threshold. If not, they are
-pruned immediately.
+The way this method worked was by iterating through all possible combinations of
+creating a gun. Each gun can have a unique barrel, magazine, grip, stock, and
+core. This was the simplest and first method I derived for solving this. It ran a
+total of $(n/5)^5$ times, causing this method to have an $O(n^5)$ time complexity,
+although it didn't save any extra data thus having a memory complexity of only
+$O(1)$.

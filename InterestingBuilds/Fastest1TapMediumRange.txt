@@ -1,5 +1,44 @@
 ./wggcalc -o InterestingBuilds/Fastest1TapMediumRange.txt -i Sniper --damageMin 100 --speedMin -5 --rangeMin 150 --sort FIRERATE --spreadAimMax 0.3 
 Current top 10 guns are: 
+[ Barrel: Drill, Magazine: Fat Cat, Grip: FG-42, Stock: Spas-12, Core: Witch Shot ]
+damage: 145.92 - 56.617
+dropoffStuds: 156.8 - 220.5
+fireRate: 122.393
+adsSpread: 0.2862
+hipfireSpread: 0.2862
+reloadTime: 16.48
+magazineSize: 1
+health: 10
+recoilHipVertical: 37.883 - 45.812
+recoilAimVertical: 37.883 - 45.812
+movementSpeed: -4.6
+
+[ Barrel: Drill, Magazine: Fat Cat, Grip: Quad-Jolly, Stock: Spas-12, Core: Witch Shot ]
+damage: 145.92 - 55.2774
+dropoffStuds: 154.448 - 217.193
+fireRate: 121.919
+adsSpread: 0.2862
+hipfireSpread: 0.2862
+reloadTime: 16
+magazineSize: 1
+health: 10
+recoilHipVertical: 43 - 52
+recoilAimVertical: 43 - 52
+movementSpeed: -3.1
+
+[ Barrel: Drill, Magazine: Fat Cat, Grip: Auto-5, Stock: Spas-12, Core: Witch Shot ]
+damage: 142.272 - 55.2015
+dropoffStuds: 156.8 - 220.5
+fireRate: 121.919
+adsSpread: 0.251856
+hipfireSpread: 0.251856
+reloadTime: 16
+magazineSize: 1
+health: 10
+recoilHipVertical: 40.42 - 48.88
+recoilAimVertical: 40.42 - 48.88
+movementSpeed: -4.6
+
 [ Barrel: Drill, Magazine: Fat Cat, Grip: Pistol Pistol, Stock: USA180, Core: Witch Shot ]
 damage: 131.602 - 47.903
 dropoffStuds: 150.4 - 211.5
@@ -26,107 +65,66 @@ recoilHipVertical: 53.449 - 64.636
 recoilAimVertical: 53.449 - 64.636
 movementSpeed: -4.45
 
-[ Barrel: Drill, Magazine: Fat Cat, Grip: M1891, Stock: Mosin, Core: Witch Shot ]
-damage: 145.92 - 58.368
-dropoffStuds: 160 - 225
-fireRate: 121.176
-adsSpread: 0.29835
-hipfireSpread: 0.29835
-reloadTime: 18.4
+[ Barrel: Drill, Magazine: Tankgewehr, Grip: Hunter, Stock: Spas-12, Core: Witch Shot ]
+damage: 109.44 - 75.9514
+dropoffStuds: 235.2 - 330.75
+fireRate: 121.386
+adsSpread: 0.2862
+hipfireSpread: 0.2862
+reloadTime: 14.84
 magazineSize: 1
-health: 10
-recoilHipVertical: 53.32 - 64.48
-recoilAimVertical: 53.32 - 64.48
-movementSpeed: -3
+recoilHipVertical: 143.276 - 173.264
+recoilAimVertical: 143.276 - 173.264
+movementSpeed: -3.35
 
-[ Barrel: Drill, Magazine: Fat Cat, Grip: Pistol Pistol, Stock: Auto-5, Core: Witch Shot ]
-damage: 131.602 - 52.6406
-dropoffStuds: 160 - 225
-fireRate: 120.139
-adsSpread: 0.27918
-hipfireSpread: 0.27918
-reloadTime: 11.2
-magazineSize: 1
-health: 10
-recoilHipVertical: 47.3 - 57.2
-recoilAimVertical: 47.3 - 57.2
-movementSpeed: -4
-
-[ Barrel: Drill, Magazine: Fat Cat, Grip: Pistol Pistol, Stock: Plunger, Core: Witch Shot ]
-damage: 134.976 - 49.9411
-dropoffStuds: 152 - 213.75
-fireRate: 120.139
-adsSpread: 0.297
-hipfireSpread: 0.297
-reloadTime: 11.2
-magazineSize: 1
-health: 10
-recoilHipVertical: 47.3 - 57.2
-recoilAimVertical: 47.3 - 57.2
-movementSpeed: -3
-
-[ Barrel: Drill, Magazine: Fat Cat, Grip: M1897 Trench Shotgun, Stock: USA180, Core: Witch Shot ]
-damage: 142.272 - 51.787
-dropoffStuds: 150.4 - 211.5
-fireRate: 119.632
-adsSpread: 0.2835
-hipfireSpread: 0.2835
-reloadTime: 16.8
-magazineSize: 1
-health: 10
-recoilHipVertical: 64.5 - 78
-recoilAimVertical: 64.5 - 78
-movementSpeed: -4.6
-
-[ Barrel: Drill, Magazine: Fat Cat, Grip: Pistol Pistol, Stock: Pancake Hammer, Core: Witch Shot ]
-damage: 134.976 - 52.3707
+[ Barrel: Drill, Magazine: Fat Cat, Grip: Hunter, Stock: Spas-12, Core: Witch Shot ]
+damage: 145.92 - 56.617
 dropoffStuds: 156.8 - 220.5
-fireRate: 119.439
-adsSpread: 0.297
-hipfireSpread: 0.297
-reloadTime: 11.2
+fireRate: 121.386
+adsSpread: 0.2862
+hipfireSpread: 0.2862
+reloadTime: 16.96
 magazineSize: 1
 health: 10
-recoilHipVertical: 47.3 - 57.2
-recoilAimVertical: 47.3 - 57.2
-movementSpeed: -4.6
+recoilHipVertical: 51.17 - 61.88
+recoilAimVertical: 51.17 - 61.88
+movementSpeed: -0.35
 
-[ Barrel: Drill, Magazine: Fat Cat, Grip: M1897 Trench Shotgun, Stock: FG-42, Core: Witch Shot ]
-damage: 145.92 - 58.368
-dropoffStuds: 160 - 225
-fireRate: 119.345
-adsSpread: 0.2835
-hipfireSpread: 0.2835
-reloadTime: 16.8
+[ Barrel: Drill, Magazine: Fat Cat, Grip: Winchester, Stock: Spas-12, Core: Witch Shot ]
+damage: 145.92 - 56.617
+dropoffStuds: 156.8 - 220.5
+fireRate: 121.386
+adsSpread: 0.2862
+hipfireSpread: 0.2862
+reloadTime: 16.96
 magazineSize: 1
 health: 10
-recoilHipVertical: 72.885 - 88.14
-recoilAimVertical: 72.885 - 88.14
-movementSpeed: -4.45
+recoilHipVertical: 51.17 - 61.88
+recoilAimVertical: 51.17 - 61.88
+movementSpeed: -0.35
 
-[ Barrel: Drill, Magazine: Fat Cat, Grip: Arisaka, Stock: Lee Enfield, Core: Witch Shot ]
-damage: 145.92 - 53.9904
-dropoffStuds: 152 - 213.75
-fireRate: 118.8
-adsSpread: 0.26892
-hipfireSpread: 0.26892
-reloadTime: 16
+[ Barrel: Drill, Magazine: Tankgewehr, Grip: Winchester, Stock: Spas-12, Core: Witch Shot ]
+damage: 109.44 - 75.9514
+dropoffStuds: 235.2 - 330.75
+fireRate: 121.386
+adsSpread: 0.2862
+hipfireSpread: 0.2862
+reloadTime: 14.84
 magazineSize: 1
-health: 4
-recoilHipVertical: 60.2 - 72.8
-recoilAimVertical: 60.2 - 72.8
-movementSpeed: 1
+recoilHipVertical: 143.276 - 173.264
+recoilAimVertical: 143.276 - 173.264
+movementSpeed: -3.35
 
-[ Barrel: Drill, Magazine: Fat Cat, Grip: M1891, Stock: MG42, Core: Witch Shot ]
-damage: 145.92 - 58.368
-dropoffStuds: 160 - 225
-fireRate: 118.8
-adsSpread: 0.2808
-hipfireSpread: 0.2808
-reloadTime: 20.24
+[ Barrel: Drill, Magazine: Fat Cat, Grip: Infinity, Stock: Spas-12, Core: Witch Shot ]
+damage: 145.92 - 53.0448
+dropoffStuds: 150.528 - 211.68
+fireRate: 121.327
+adsSpread: 0.2862
+hipfireSpread: 0.2862
+reloadTime: 17.12
 magazineSize: 1
 health: 10
 recoilHipVertical: 43 - 52
 recoilAimVertical: 43 - 52
-movementSpeed: -0.2
+movementSpeed: -4.6
 

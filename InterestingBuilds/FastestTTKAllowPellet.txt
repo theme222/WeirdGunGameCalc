@@ -1,5 +1,31 @@
 ./wggcalc -o InterestingBuilds/FastestTTKAllowPellet.txt -i SMG AR LMG --speedMin 0 --magazineMin 30 --spreadAimMax 0.7 --rangeMin 150 --recoilAimMax 35 --ffm Auto 
 Current top 10 guns are: 
+[ Barrel: FC200SH, Magazine: Paintball, Grip: M-16-CQB, Stock: Spas-12, Core: Frankenstein ]
+damage: 13.0536 - 9.75582
+dropoffStuds: 151.045 - 232.378
+fireRate: 2036.47
+adsSpread: 0.37524
+hipfireSpread: 10.0064
+reloadTime: 7.43256
+magazineSize: 49
+recoilHipVertical: 39.42 - 54.75
+recoilAimVertical: 23.652 - 32.85
+movementSpeed: 2.8
+TTK: 0.206239 Seconds
+
+[ Barrel: FC200SH, Magazine: ECHO11, Grip: M-16-CQB, Stock: Spas-12, Core: Frankenstein ]
+damage: 14.5188 - 10.8509
+dropoffStuds: 151.045 - 232.378
+fireRate: 1725.82
+adsSpread: 0.43566
+hipfireSpread: 11.6176
+reloadTime: 5.3946
+magazineSize: 35
+recoilHipVertical: 35.2809 - 49.0013
+recoilAimVertical: 21.1685 - 29.4007
+movementSpeed: 4.675
+TTK: 0.208596 Seconds
+
 [ Barrel: Shower, Magazine: The Chief, Grip: The Chief, Stock: FC200SH, Core: Frankenstein ]
 damage: 14.5163 - 10.9522
 dropoffStuds: 155.792 - 239.68
@@ -28,6 +54,19 @@ recoilAimVertical: 24.3 - 33.75
 movementSpeed: 0.3
 TTK: 0.21028 Seconds
 
+[ Barrel: Flash Freezer, Magazine: Paintball, Grip: M-16-CQB, Stock: Spas-12, Core: Frankenstein ]
+damage: 12.7008 - 9.49215
+dropoffStuds: 151.045 - 232.378
+fireRate: 1994.48
+adsSpread: 0.37524
+hipfireSpread: 10.0064
+reloadTime: 6.882
+magazineSize: 49
+recoilHipVertical: 35.8722 - 49.8225
+recoilAimVertical: 21.5233 - 29.8935
+movementSpeed: 2.8
+TTK: 0.210581 Seconds
+
 [ Barrel: FC200SH, Magazine: Drill, Grip: M-16-CQB, Stock: Spas-12, Core: Frankenstein ]
 damage: 11.8548 - 8.85988
 dropoffStuds: 151.045 - 232.378
@@ -39,7 +78,7 @@ magazineSize: 76
 health: -8
 recoilHipVertical: 39.42 - 54.75
 recoilAimVertical: 23.652 - 32.85
-movementSpeed: 2
+movementSpeed: 7.8
 TTK: 0.210703 Seconds
 
 [ Barrel: FC200SH, Magazine: ECHO11, Grip: FC200SH, Stock: Spas-12, Core: Frankenstein ]
@@ -52,7 +91,7 @@ reloadTime: 4.86
 magazineSize: 35
 recoilHipVertical: 39.1473 - 54.3713
 recoilAimVertical: 23.4884 - 32.6227
-movementSpeed: 1.875
+movementSpeed: 7.675
 TTK: 0.210703 Seconds
 
 [ Barrel: RN516, Magazine: FC200SH, Grip: M1891, Stock: Famas F1, Core: Frankenstein ]
@@ -68,68 +107,29 @@ recoilAimVertical: 24.3 - 33.75
 movementSpeed: 0.3
 TTK: 0.212404 Seconds
 
-[ Barrel: FC200SH, Magazine: Restroom, Grip: Musket, Stock: Fire Flamer, Core: Frankenstein ]
-damage: 14.43 - 10.856
-dropoffStuds: 154.128 - 237.12
-pellets: 2
-fireRate: 1681.59
-adsSpread: 0.553591
-hipfireSpread: 14.7624
-reloadTime: 3.4452
-magazineSize: 35
-recoilHipVertical: 37.179 - 51.6375
-recoilAimVertical: 22.3074 - 30.9825
-TTK: 0.214083 Seconds
+[ Barrel: Flash Freezer, Magazine: Paintball, Grip: FC200SH, Stock: Spas-12, Core: Frankenstein ]
+damage: 12.7008 - 9.69269
+dropoffStuds: 159.76 - 245.784
+fireRate: 1974.54
+adsSpread: 0.37524
+hipfireSpread: 10.0064
+reloadTime: 6.2
+magazineSize: 49
+recoilHipVertical: 39.8034 - 55.2825
+recoilAimVertical: 23.882 - 33.1695
+movementSpeed: 5.8
+TTK: 0.212708 Seconds
 
-[ Barrel: Medal, Magazine: FC200SH, Grip: M1891, Stock: Charge Rifle, Core: Frankenstein ]
-damage: 12.9492 - 9.81653
-dropoffStuds: 156.832 - 241.28
-fireRate: 1960.24
-adsSpread: 0.492874
-hipfireSpread: 13.1433
-reloadTime: 3.68
-magazineSize: 30
-recoilHipVertical: 37.584 - 52.2
-recoilAimVertical: 22.5504 - 31.32
-movementSpeed: 4.3
-TTK: 0.214259 Seconds
-
-[ Barrel: Medal, Magazine: FC200SH, Grip: M1891, Stock: Chauchat, Core: Frankenstein ]
-damage: 12.9492 - 9.686
-dropoffStuds: 150.8 - 232
-fireRate: 1960.24
-adsSpread: 0.602402
-hipfireSpread: 16.0641
-reloadTime: 3.404
-magazineSize: 30
-recoilHipVertical: 38.1713 - 53.0156
-recoilAimVertical: 22.9028 - 31.8094
-movementSpeed: 1.3
-TTK: 0.214259 Seconds
-
-[ Barrel: Medal, Magazine: FC200SH, Grip: M1891, Stock: VSSR, Core: Frankenstein ]
-damage: 12.9492 - 9.73169
-dropoffStuds: 152.911 - 235.248
-fireRate: 1960.24
-adsSpread: 0.613355
-hipfireSpread: 16.3561
-reloadTime: 3.68
-magazineSize: 30
-recoilHipVertical: 37.1142 - 51.5475
-recoilAimVertical: 22.2685 - 30.9285
-movementSpeed: 2.3
-TTK: 0.214259 Seconds
-
-[ Barrel: Medal, Magazine: FC200SH, Grip: M1891, Stock: M60, Core: Frankenstein ]
-damage: 12.9492 - 9.686
-dropoffStuds: 150.8 - 232
-fireRate: 1960.24
-adsSpread: 0.57502
-hipfireSpread: 15.3339
-reloadTime: 3.542
-magazineSize: 30
-recoilHipVertical: 39.933 - 55.4625
-recoilAimVertical: 23.9598 - 33.2775
-movementSpeed: 1.3
-TTK: 0.214259 Seconds
+[ Barrel: M40, Magazine: Paintball, Grip: VSSR, Stock: Spas-12, Core: Frankenstein ]
+damage: 11.2896 - 8.47944
+dropoffStuds: 151.791 - 233.524
+fireRate: 2246.42
+adsSpread: 0.361431
+hipfireSpread: 9.63816
+reloadTime: 6.2
+magazineSize: 49
+recoilHipVertical: 41.1669 - 57.1763
+recoilAimVertical: 24.7001 - 34.3058
+movementSpeed: 0.8
+TTK: 0.213673 Seconds
 
